@@ -1,0 +1,28 @@
+# Ambientes virtuais
+.venv/
+.venv-*/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Segredos
+.env
+*.pem
+*.key
+
+# Dados e modelos pesados (ajuste conforme o projeto)
+data/raw/
+*.parquet
+*.pkl
+*.joblib
+
+# VS Code e sistema
+.vscode/
+.DS_Store
