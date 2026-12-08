@@ -1,0 +1,22 @@
+# Preserve Markdown hard breaks in the reviewed historical documents.
+/docs/project/approvals/NA02_Task05_02_Approval_and_Codex_Start_v1.0.md whitespace=-blank-at-eol
+/docs/project/approvals/NA02_Task05_03_Approval_and_Codex_Start_v1.0.md whitespace=-blank-at-eol
+/docs/project/approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase01_Closure_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase01_Task01_Handover.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase01_Technical_Review_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase02_Closure_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase02_Plan_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase02_Task01_Handover_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase02_Technical_Review_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase03_Task01_Handover_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase03_Technical_Review_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase04_ADR_Collection_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Phase04_Task01_Handover_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Project_Charter_Business_Case_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Repository_and_Phase05_Codex_Handover_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Resource_Cost_and_Effort_Estimate_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_System_Architecture_and_Technical_Design_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NA02_Technical_Requirements_and_Feasibility_Report_v0.1.md whitespace=-blank-at-eol
+/docs/project/current/NEDS_Accelerated_Development_Protocol_v1.0.md whitespace=-blank-at-eol
+/docs/project/current/NEDS_v1.1.md whitespace=-blank-at-eol

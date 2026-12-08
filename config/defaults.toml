@@ -1,0 +1,13 @@
+[runtime]
+profile = "local"
+device = "cpu"
+max_workers = 4
+
+[resources]
+target_combined_rss_gib = 6
+stop_or_reduce_rss_gib = 8
+storage_reserve_min_gib = 10
+storage_reserve_max_gib = 20
+
+[serving]
+host = "127.0.0.1"

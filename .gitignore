@@ -26,3 +26,62 @@ data/raw/
 # VS Code e sistema
 .vscode/
 .DS_Store
+
+# Retained staging and archive material
+/Current/
+/Archive/
+/REPLACEMENT_MANIFEST.md
+/NA02_Task05_02_Approval_and_Codex_Start_v1.0.md
+/NA02_Task05_03_Approval_and_Codex_Start_v1.0.md
+/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md
+/NA02_Staging_*.zip
+*:Zone.Identifier
+*:mshield
+
+# Local configuration and runtime paths
+.env*
+!.env.example
+/config/local.toml
+/config/local.*.toml
+!/config/local.example.toml
+/.local/
+
+# Data, evaluation inputs and generated artefacts
+/data/
+/holdout/
+/holdouts/
+/downloads/
+/artifacts/
+/artefacts/
+/outputs/
+/logs/
+/models/
+/checkpoints/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.duckdb
+*.duckdb.wal
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.log
+
+# Local build and tool caches
+/.ruff_cache/
+/.cache/
+/build/
+/dist/
+/.coverage
+/htmlcov/

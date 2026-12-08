@@ -1,0 +1,4 @@
+[paths]
+# Supply approved absolute paths on controlled Linux storage.
+data_root = ""
+runtime_root = ""

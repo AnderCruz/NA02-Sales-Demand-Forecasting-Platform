@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "na02"
+version = "0.1.0"
+description = "Nowa Demand Intelligence repository scaffold"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+# The baseline group reproduces the retained Phase 05.01 inventory.
+# It is an environment profile, independent of the runtime requirements.
+[dependency-groups]
+baseline = [
+    "cloudpickle==3.1.3",
+    "joblib==1.6.0",
+    "narwhals==2.30.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "python-dateutil==4.0.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "threadpoolctl==3.8.0",
+    "tzdata==2026.6",
+]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+    "setuptools==84.2.1",
+]
+notebooks = ["ipykernel==7.4.0"]
+
+[tool.uv]
+default-groups = ["baseline", "dev"]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
