@@ -1,6 +1,6 @@
 # NA02 Evidence Log
 
-**Revision** 1.1 · **Date** 2026-12-08 · **Phase** 05 · **Task** 05.04
+**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
 
 ## Phase 01 evidence retained
 
@@ -241,3 +241,15 @@ Temporary checker in Work-only scratch. No product code, fixtures, host installa
 | P05.04-INDEX | Exact reconciliation and selective staging evidence are recorded in the Task 05.04 handover. |
 
 [OWN-08 approval](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) · [Task 05.04 handover](../approvals/NA02_Task05_04_Handover_v1.0.md)
+
+## Phase 05 finalisation under OWN-10
+
+| Evidence | Result |
+|---|---|
+| OWN-09 | Task 05.04 and the exact initial baseline approved. The local receipt and independent review agree on the initial tree and commit. |
+| OWN-10 | Initial commit verification accepted and bounded finalisation authorised. |
+| P05-IDE | Pass — owner-reported IDE evidence. Interactive VS Code notebook used the NA02 project interpreter and returned 42. |
+| P05-FIN-VERIFY | Offline lock, owner and isolated profile consistency, Ruff and two Pytest smoke tests passed. Fourteen README bootstrap cases passed with stubs. |
+| P05-FIN-PRESERVE | Both archive snapshots, the recovery copy and ten deliberate working-tree differences matched their recorded hashes at preflight. The C: backing volume was above the binding 20 GiB floor. A read-only size breakdown was captured separately. |
+
+[Approval, exact-source provenance and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)

@@ -4,7 +4,9 @@ Follow the [Notebook Development Standard](../docs/project/current/NA_Notebook_D
 
 ## Interpreter and execution
 
-In VS Code connected to Ubuntu WSL, use **Select Kernel → Python Environments** and choose the project’s `.venv/bin/python`. IPykernel 7.4.0 is installed in the project environment. Its bundled `python3` kernelspec is under `.venv/share/jupyter/kernels/python3/`. A local data-free launch confirmed the executable, arithmetic result and clean shutdown. VS Code kernel selection remains an owner-side check. [Environment handover](../docs/project/approvals/NA02_Task05_03_Handover_v1.0.md)
+In VS Code connected to Ubuntu WSL, use **Select Kernel → Python Environments** and choose the project’s `.venv/bin/python`. IPykernel 7.4.0 is installed in the project environment. Its bundled `python3` kernelspec is under `.venv/share/jupyter/kernels/python3/`. A local data-free launch confirmed the executable, arithmetic result and clean shutdown. [Environment handover](../docs/project/approvals/NA02_Task05_03_Handover_v1.0.md)
+
+**Pass — owner-reported IDE evidence.** The Project Owner confirmed that the interactive VS Code notebook selected NA02’s `.venv/bin/python` and returned `42`. [OWN-10 evidence](../docs/project/approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
 
 For an authorised notebook, record the input and environment versions, configuration, assumptions and results. Run it from a clean kernel in order and record the outcome and limitations.
 

@@ -1,6 +1,6 @@
 # NA02 Project Owner Decision Register
 
-**Revision** 1.1 · **Date** 2026-12-08 · **Phase** 05 · **Task** 05.04
+**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
 
 Decision status is separate from lifecycle status. Approved methodology and authorisation to begin the task do not establish scope approval, feasible data rights, a binding specification, spending authority or phase completion.
 
@@ -125,3 +125,12 @@ Task 05.04 and Phase 06 require separate authorisation. DS-08 remains conditiona
 Local commit, physical cleanup, remote access, Phase 05 closure and Phase 06 require separate approval.
 
 [OWN-08 approval](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) · [Task 05.04 handover](../approvals/NA02_Task05_04_Handover_v1.0.md)
+
+## Phase 05 finalisation decisions
+
+| Record | Approved decision |
+|---|---|
+| OWN-09 | Accept Task 05.04 and TR5.4-F01–F05. Authorise one local exact-tree baseline commit. |
+| OWN-10 | Accept the verified initial commit and authorise bounded work on TR5.4-F02–F04 with one complementary local commit conditional on acceptance. Record the owner-side interactive notebook result. |
+
+Phase 05 closure, Phase 06, physical cleanup and remote publication require separate approval. [Approval and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)

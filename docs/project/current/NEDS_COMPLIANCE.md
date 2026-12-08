@@ -1,6 +1,6 @@
 # NA02 NEDS v1.1 Compliance Record
 
-**Revision** 1.1 · **Date** 2026-12-08 · **Phase** 05 · **Task** 05.04
+**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
 
 This record assesses the Phase 01 documentation against the mandatory standard. Evidence of a plan is limited to planning. Requirements outside this task remain applicable in the authorised later phases. No exceptions or waivers are approved.
 
@@ -107,3 +107,14 @@ Phase 04 documentary gate Completed under OWN-04; P04-AC09 satisfied. OWN-05 app
 | §§14–15 | Historical preservation reviewed and candidate files scanned locally for credentials, private paths, restricted artefacts and unsafe config. |
 
 [OWN-08 approval](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) · [Task 05.04 handover](../approvals/NA02_Task05_04_Handover_v1.0.md)
+
+## Phase 05 finalisation overlay
+
+| NEDS sections | Evidence |
+|---|---|
+| §§3, 15–16 | Task 05.04 approved under OWN-09. OWN-10 accepts the initial baseline verification and authorises bounded finalisation. Phase 05 closure remains a separate gate. |
+| §§5, 10, 18 | Storage floor aligned in configuration and smoke assertions. Offline lock and package checks, the complete scaffold suite and data-free bootstrap guard checks passed. |
+| §§7–10, 14–16 and NDS | Owner-reported IDE check passed in VS Code WSL. The interpreter was the NA02 project environment and the arithmetic result was 42. |
+| §§14–15 | Exact historical records, local variants and recovery remain preserved. Publication and cleanup have separate approval gates. |
+
+[Finalisation record and evidence provenance](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)

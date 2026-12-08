@@ -1,6 +1,6 @@
 # NA02 Traceability Matrix
 
-**Revision** 1.1 · **Date** 2026-12-08 · **Phase** 05 · **Task** 05.04
+**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
 
 ## Phase 01 assessment retained
 
@@ -256,3 +256,13 @@ P04-AC09: Pass at documentary gate under TR-REVIEW-04 and OWN-04; see [closure](
 | TR5.3-F05 | Physical capacity check, bounded process-tree measurements and preserved recovery copy. |
 
 [OWN-08 approval](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) · [Task 05.04 handover](../approvals/NA02_Task05_04_Handover_v1.0.md)
+
+## Phase 05 finalisation traceability
+
+| Control | Evidence |
+|---|---|
+| TR5.4-F01 | Verified immutable initial commit and approved tree. |
+| TR5.4-F02 | [Config](../../../config/defaults.toml), [scaffold test](../../../tests/test_scaffold.py) and actual C: floor check. |
+| TR5.4-F03 | [Guarded README](../../../README.md), data-free stub tests and [notebook guidance](../../../notebooks/README.md), with owner-reported IDE evidence. |
+| TR5.4-F04 | [Portable approvals and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md) with exact-source provenance. |
+| TR5.4-F05 | Phase 05 closure, Phase 06 and remote publication remain separate approvals. |

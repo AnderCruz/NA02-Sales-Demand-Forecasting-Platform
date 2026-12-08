@@ -22,7 +22,7 @@ def test_scaffold_configuration_preserves_local_limits():
     assert defaults["resources"] == {
         "target_combined_rss_gib": 6,
         "stop_or_reduce_rss_gib": 8,
-        "storage_reserve_min_gib": 10,
+        "storage_reserve_min_gib": 20,
         "storage_reserve_max_gib": 20,
     }
     assert defaults["serving"]["host"] == "127.0.0.1"

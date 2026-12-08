@@ -33,4 +33,4 @@ End each task with: phase/task, lifecycle status, artefacts changed, command/tes
 
 ## Current task restriction (NA02 handover)
 
-[OWN-08](docs/project/approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) authorises Phase 05 Task 05.04 only. Use the verified `uv.lock` and the existing interpreter for offline checks. Preserve archives, recovery copies and original staging files. Reconcile the Git index through an explicit verified path list. Commit, remote operations, physical cleanup, Phase 05 closure and Phase 06 each require separate Project Owner approval.
+[OWN-10](docs/project/approvals/NA02_Phase05_Finalisation_Record_v1.0.md) authorises bounded Phase 05 finalisation after the verified initial baseline. Use the existing interpreter and verified lock. Preserve archives, recovery copies and the ten intentional working-tree variants. After review of the complementary local commit, wait for explicit approval of Phase 05 closure and Phase 06. Physical cleanup and remote operations require separate approval.

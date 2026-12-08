@@ -1,6 +1,6 @@
 # NA02 Risk, Assumption, Issue and Dependency Register
 
-**Revision** 1.1 · **Date** 2026-12-08 · **Phase** 05 · **Task** 05.04
+**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
 
 Ratings are judgement for prioritisation. Owners below are proposed role owners, except Ander as Project Owner. Customer roles remain unassigned. Review labels in this register describe record disposition.
 
@@ -107,3 +107,11 @@ Phase 04 disposition: OWN-04 resolved D-07 at the design gate and left D-08 open
 - The staged-tree inspection is local and bounded. Historical and remote exposure and IDE kernel selection remain separate checks.
 
 [OWN-08 approval](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md) · [Task 05.04 handover](../approvals/NA02_Task05_04_Handover_v1.0.md)
+
+## Phase 05 finalisation under OWN-10
+
+- R-19/R-24. Both scaffold reserve settings now record the binding 20 GiB physical free-space floor. Four workers, 6 GiB combined RSS target and 8 GiB stop-or-reduce remain binding. The setting records a threshold and operational checks measure it before work.
+- R-24. The Project Owner reported a passing interactive notebook check. The local verification covers a scaffold and the retained environments.
+- R-25. The initial baseline and historical originals are preserved. Review storage-reduction candidates separately and retain recovery copies and archive evidence until explicitly approved for disposition.
+
+[Approval and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
