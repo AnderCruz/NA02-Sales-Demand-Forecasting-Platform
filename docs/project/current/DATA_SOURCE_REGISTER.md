@@ -118,3 +118,15 @@ Source decisions and rights gaps above are unchanged. Phase 04 adds the followin
 | DS-01 and calendar/promo inputs | Separate tenant/workspace manifest and permissions, restrictions on PII and comparator vintages, timetable/coverage and availability proof. DS-04/05/06 context/optional scope governed independently. | Track B HOLD, no new permissions or rights inferred. |
 
 Retain Phase 06 final contracts, Phase 07 authorised ingestion and Phase 09 temporal freeze.
+
+## Phase 06 current source authority under OWN-11
+
+Earlier source assessments above remain historical. [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) adds the following current decision.
+
+| Source or track | Current authority and evidence |
+|---|---|
+| DS-07 | Approved solely for tiny deterministic synthetic engineering fixtures under Track A. Version `literal-v1` uses handwritten, invented rows, no randomness and no external inputs. Scope and receipts declare engineering test purpose, the OWN-11 authority, the NA02 steward role and fixture review lifecycle. No real personal or retailer identifiers. Evidence supports workflow, schema and arithmetic. |
+| DS-08 | Conditional. Any later qualification requires separate scope and rights, a pinned original train object, at most 350 publisher MB, 1,000 series and 500,000 projected rows, plus verified temporal and unit provenance. Provider evaluation remains excluded from access. |
+| Track B | On hold. Retailer, rights, matched comparator and adequate operational evidence remain prerequisites. |
+
+OWN-12 maintains the above scope. The v0.2 evaluation and snapshot receipts use separately constructed DS-07 fixtures solely for engineering. DS-08 stays conditional, provider evaluation and final holdout access stay excluded, and Track B remains on hold.

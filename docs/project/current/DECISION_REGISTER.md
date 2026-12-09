@@ -134,3 +134,34 @@ Local commit, physical cleanup, remote access, Phase 05 closure and Phase 06 req
 | OWN-10 | Accept the verified initial commit and authorise bounded work on TR5.4-F02–F04 with one complementary local commit conditional on acceptance. Record the owner-side interactive notebook result. |
 
 Phase 05 closure, Phase 06, physical cleanup and remote publication require separate approval. [Approval and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
+
+## Phase 05 closure and Phase 06 authority
+
+| ID | Decision and disposition |
+|---|---|
+| OWN-11 | Project Owner approved both verified local baselines, closed Phase 05, authorised one integrated Task 06.01 and approved the simplified operating method under NEDS, ADP and NDS. The DS-07 authority covers synthetic engineering fixtures. DS-08 remains conditional and Track B remains on hold. [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) |
+
+### Pending contract decisions for technical review
+
+| Proposal | Decision needed | Effect now |
+|---|---|---|
+| Contract naming and compatibility | Review v0.1 keys, exact decimal wire precision, status vocabulary, partition revisions and the strict schema migration policy. | Use the v0.1 labels for engineering evidence pending approval. |
+| Source-specific calendar and measurement | Agree retailer clock and overnight/DST policy, selling-unit conversions, pack changes and stock-mask coverage only with authorised source evidence. | Refuse unknown or incompatible evidence. Fixtures use a London calendar and explicit unit versions. |
+| Lifecycle and evaluation | Determine real-source retention and owners, evaluator access/custody and freeze the operational comparison and metric policy at the authorised gates. | Apply the fixture-only gate and matched-view checks. Source access and Phase 07 retain separate authority. |
+
+## OWN-12 corrective authority
+
+| ID | Disposition |
+|---|---|
+| OWN-12 | Project Owner approved corrective iteration and TR6-F01 to TR6-F05 as recorded in [OWN-12](../approvals/NA02_Task06_01_Corrective_Approval_Record_v1.0.md). This approval covers correction and regression tests within the existing phase. Final contracts, grouped local commit, phase closure and Phase 07 stay at separate gates. |
+| TR6-F01 | Approved for implementation. Use frozen independently derived actual eligibility and distinct counterpart proof. |
+| TR6-F02 | Approved for implementation. Freeze the expected cohort and keep payload, revision and snapshot receipt identity immutable. |
+| TR6-F03 | Approved for implementation. Use canonical UTC identity, deadline within D and explicit sequential attempt evidence. |
+| TR6-F04 | Approved for implementation. Adopt draft v0.2 structure, canonical decimal identity and explicit unit/calendar constraints for synthetic engineering. |
+| TR6-F05 | Approved for implementation. Preserve earlier evidence and reproduce defects and corrective checks in the compact review. |
+
+## OWN-13 acceptance and local baseline authority
+
+| ID | Decision |
+|---|---|
+| OWN-13 | The Project Owner accepted Task 06.01, Corrective Iteration 02, v0.2 for synthetic engineering and TR6-F01–F05 following independent review. The approved projected tree is `c96f618da6872cdf2a3a9ddaae5116ce36a5d588`. The owner authorised a single conditional local commit with the documented governance-only delta. Phase 06 closure and any Phase 07 work require further explicit approval. [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) |

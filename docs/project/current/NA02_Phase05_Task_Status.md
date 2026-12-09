@@ -1,6 +1,6 @@
 # NA02 — Phase 05 task status
 
-**Revision** 1.3 · **Date** 2026-12-08 · **Phase status** In Development
+**Revision** 1.4 · **Date** 2026-12-08 · **Phase status** Completed
 
 This record tracks execution of the approved [Phase 05 plan](NA02_Phase05_Plan_v1.0.md) and sequencing in [handover R03](NA02_Repository_and_Phase05_Codex_Handover_v0.1.md).
 
@@ -13,4 +13,4 @@ This record tracks execution of the approved [Phase 05 plan](NA02_Phase05_Plan_v
 
 [OWN-06 approval](../approvals/NA02_Task05_02_Approval_and_Codex_Start_v1.0.md) · [OWN-07 approval and technical review](../approvals/NA02_Task05_03_Approval_and_Codex_Start_v1.0.md) · [OWN-08 approval and technical review](../approvals/NA02_Task05_04_Approval_and_Codex_Start_v1.0.md)
 
-Phase 05 finalisation under [OWN-10](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md) aligns the storage floor, hardens the bootstrap and records the owner IDE check. Phase 05 closure and Phase 06 authorisation remain separate decisions.
+Phase 05 finalisation under [OWN-10](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md) aligns the storage floor, hardens the bootstrap and records the owner IDE check. [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) accepts the technical review, closes Phase 05 and separately authorises Task 06.01.

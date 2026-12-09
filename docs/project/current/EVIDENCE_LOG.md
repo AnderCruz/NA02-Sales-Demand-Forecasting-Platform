@@ -253,3 +253,24 @@ Temporary checker in Work-only scratch. No product code, fixtures, host installa
 | P05-FIN-PRESERVE | Both archive snapshots, the recovery copy and ten deliberate working-tree differences matched their recorded hashes at preflight. The C: backing volume was above the binding 20 GiB floor. A read-only size breakdown was captured separately. |
 
 [Approval, exact-source provenance and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
+
+## Phase 06 task 06.01
+
+| ID | Evidence | Interpretation |
+|---|---|---|
+| P06-OWN | [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) and [source/derivative provenance](../approvals/NA02_OWN-11_Provenance.tsv). | Project Owner accepted both local baselines, closed Phase 05 and authorised Task 06.01 and the bounded DS-07 fixture work. |
+| P06-BASE | Local read-only reconstruction identified main, the approved HEAD and sole parent, the 85-path tree and matching index. Both archive receipts, 95 historical working-tree files, recovery and environment fingerprints and ten local variants matched the earlier evidence. | Verified locally at preflight. See the compact Task 06.01 technical review for exact commands, postflight and inventory. |
+| P06-QA | [Versioned contract, field dictionary and schema](../../contracts/README.md), deterministic fixture tests and compact Task 06.01 execution and patch evidence. | Scope is schema and engineering validation. Independent review and the Project Owner gate remain pending. |
+
+## Corrective Iteration 02 evidence
+
+| ID | Evidence |
+|---|---|
+| P06-REVIEW | [OWN-12](../approvals/NA02_Task06_01_Corrective_Approval_Record_v1.0.md) accepts the review recommendations for correction. Independently projected v0.1 tree `eed12247de66ff6e3a2b6a843f45c4e9d1944684`; original source and review hashes recorded in [OWN-12 provenance](../approvals/NA02_OWN-12_Provenance.tsv). |
+| P06-CORR | The v0.2 [schema and field evidence](../../contracts/README.md), reproduced v0.1 defects, v0.2 regressions, command logs and patch verification are indexed by the Corrective Iteration 02 technical review ZIP. Technical review and Project Owner acceptance are pending. |
+
+## Task 06.01 acceptance evidence
+
+| ID | Evidence | Disposition |
+|---|---|---|
+| P06-ACCEPT | [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) and [independent review and provenance](../approvals/NA02_Task06_01_Independent_Review_Provenance_v1.0.md). | Independent corrective review passed, and the Project Owner accepted AC06-01–08, v0.2 and TR6-F01–F05 for synthetic engineering. The exact reviewed candidate and approved delta are verified separately in the local commit receipt. |

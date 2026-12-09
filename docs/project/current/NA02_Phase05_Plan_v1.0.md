@@ -15,4 +15,4 @@
 | Dependencies | OWN-04, OWN-05, local access, approved migration map, later tool permissions; no assumed remote or dataset rights. |
 | Completion status | Planned; 05.01 authorised, no local execution yet. |
 
-See [handover R03](NA02_Repository_and_Phase05_Codex_Handover_v0.1.md), [closure](NA02_Phase04_Closure_v1.0.md) and [launch](NA02_PHASE_05_CODEX_START.md). Tasks 05.02–05.04 remain Planned and are not authorised for execution yet.
+See [handover R03](NA02_Repository_and_Phase05_Codex_Handover_v0.1.md), [closure](NA02_Phase04_Closure_v1.0.md) and [launch](NA02_PHASE_05_CODEX_START.md). The initial sequence required separate task approvals. The [task status](NA02_Phase05_Task_Status.md) records the completed execution and [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) closes Phase 05.

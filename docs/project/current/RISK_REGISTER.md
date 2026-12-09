@@ -115,3 +115,21 @@ Phase 04 disposition: OWN-04 resolved D-07 at the design gate and left D-08 open
 - R-25. The initial baseline and historical originals are preserved. Review storage-reduction candidates separately and retain recovery copies and archive evidence until explicitly approved for disposition.
 
 [Approval and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
+
+## Phase 06 contract risks
+
+| Risk | Impact and mitigation | Owner and gate |
+|---|---|---|
+| R-26 | Wire precision, semantic identities or later source mapping may be insufficient. Review draft bounds, half-open effective periods, unit versions and owner-approved migrations before external consumers. | Contract steward and Project Owner, Phase 06 review |
+| R-27 | Source rights, practical availability or selling-unit comparability may remain unproven. Keep DS-08 conditional and Track B on hold. Select only demonstrably available vintages and fail closed on ambiguous dates, units and receipt evidence. | Data steward, authorised qualification and Phase 09 |
+| R-28 | In-memory fixture checks cannot establish authentication, physical retention, durable publication, comparator operations or scale. Preserve runtime and evaluator controls as gates and avoid promoting synthetic evidence. | Technical and evaluation leads, later authorised phases |
+
+## Corrective iteration controls
+
+| Risk | Current control and residual boundary |
+|---|---|
+| R-29 | A self-consistent submitted payload can conceal substitutions. Independently established cohort, attempt and snapshot receipts bind v0.2 engineering fixtures. Durable authenticated evidence and publication concurrency remain future work. |
+| R-30 | Submitted evaluation can hide an eligible actual or replace an on-time comparator. Verify all expected cells against the frozen actual selection and counterpart pin. Operational source timing and evaluator custody remain qualification gates. |
+| R-31 | Repeated local times and late decisions can distort operational comparisons. Bind instants in UTC, enforce a same-day synthetic deadline and require terminal/readiness evidence for sequential attempts. Retailer-specific DST and overnight policies remain pending. |
+
+The [independent review and provenance](../approvals/NA02_Task06_01_Independent_Review_Provenance_v1.0.md) accepted the fixture controls for R-29–R-31 under [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md). Durable authenticated custody, the missed or late origin denominator, release rights and actual source calendar and measurement qualification remain open for their later authorised gates.

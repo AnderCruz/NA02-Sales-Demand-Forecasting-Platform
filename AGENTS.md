@@ -2,7 +2,7 @@
 
 ## Read before making changes
 
-Use [the canonical project records](docs/project/current/START_HERE_CURRENT.md) and [the current status](docs/project/current/PROJECT_STATUS.md). Read [NEDS v1.1](docs/project/current/NEDS_v1.1.md), [the NA02 Master Prompt](docs/project/current/NA02_Master_Prompt.md), [the Accelerated Development Protocol](docs/project/current/NEDS_Accelerated_Development_Protocol_v1.0.md) and [the handover protocol](docs/project/current/CHAT_WORK_CODEX_HANDOVER_PROTOCOL.md) in full. Consult [the task status](docs/project/current/NA02_Phase05_Task_Status.md), [the decision register](docs/project/current/DECISION_REGISTER.md), [the ADR register](docs/project/current/ADR_REGISTER.md) and the latest handover before acting. Surface missing or inconsistent authority and respect tool permissions.
+Use [the canonical project records](docs/project/current/START_HERE_CURRENT.md) and [the current status](docs/project/current/PROJECT_STATUS.md). Read [NEDS v1.1](docs/project/current/NEDS_v1.1.md), [the NA02 Master Prompt](docs/project/current/NA02_Master_Prompt.md), [the Accelerated Development Protocol](docs/project/current/NEDS_Accelerated_Development_Protocol_v1.0.md) and [the handover protocol](docs/project/current/CHAT_WORK_CODEX_HANDOVER_PROTOCOL.md) in full. Consult [the task status](docs/project/current/NA02_Phase06_Task_Status.md), [the decision register](docs/project/current/DECISION_REGISTER.md), [the ADR register](docs/project/current/ADR_REGISTER.md) and the latest handover before acting. Surface missing or inconsistent authority and respect tool permissions.
 
 The root `AGENTS.md` governs development in the existing repository. The original `Current/` and `Archive/` trees and phase launch files are retained historical evidence.
 
@@ -23,7 +23,7 @@ Keep secrets out of code, logs and Git. Use least privilege, input validation, s
 
 Use only approved data and point-in-time features; distinguish observed sales from latent demand and missing rows from zero sales. Split before fitting transformations, enforce chronological cutoffs and test leakage. Freeze evaluation design before candidate tuning. Establish meaningful statistical baselines; compare ML/DL on the same relevant splits and metrics. Assess DL even if implementation is not justified. Record compute cost, latency, uncertainty, bias, explainability, limitations and experiment evidence. Never represent synthetic data or foreign benchmarks as UK operational validation.
 
-For NA02, preserve the approved scope and versioned forecast interfaces intended for NA03/NA09. Proposed 7/14/28-day horizons and P10/P50/P90 outputs become binding only through project requirements approval. Do not introduce procurement automation or unapproved inventory optimisation.
+For NA02, preserve the approved scope and versioned forecast interfaces intended for NA03/NA09. Preserve the approved 28-day daily lead grid, Day H and Days 1–H selections at 7/14/28, and P10/P50/P90 at native grain. Do not introduce procurement automation or unapproved inventory optimisation.
 
 ## Verification and handover
 
@@ -33,4 +33,6 @@ End each task with: phase/task, lifecycle status, artefacts changed, command/tes
 
 ## Current task restriction (NA02 handover)
 
-[OWN-10](docs/project/approvals/NA02_Phase05_Finalisation_Record_v1.0.md) authorises bounded Phase 05 finalisation after the verified initial baseline. Use the existing interpreter and verified lock. Preserve archives, recovery copies and the ten intentional working-tree variants. After review of the complementary local commit, wait for explicit approval of Phase 05 closure and Phase 06. Physical cleanup and remote operations require separate approval.
+[OWN-11](docs/project/approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) closes Phase 05 and authorises Task 06.01 under the [Phase 06 work start](docs/project/current/NA02_PHASE_06_WORK_START.md). Use the existing interpreter and lock. Preserve the approved baselines, archives, recovery copies and ten working-tree variants. DS-07 is limited to synthetic engineering fixtures. DS-08 remains conditional and Track B stays on hold. Staging, commits, source access, dependencies, spending, physical cleanup, remote operations and Phase 07 require their applicable separate approvals.
+
+[OWN-12](docs/project/approvals/NA02_Task06_01_Corrective_Approval_Record_v1.0.md) authorises Corrective Iteration 02 and TR6-F01–F05 within that scope. Use the active v0.2 candidate and preserve the exact v0.1 draft evidence. Contract acceptance, local commit authority and further phase work remain separate Project Owner gates.

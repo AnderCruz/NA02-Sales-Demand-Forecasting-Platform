@@ -1,0 +1,1387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NA02 canonical contract catalogue v0.2",
+  "description": "Select an entry in $defs and apply the documented Python semantic checks.",
+  "$defs": {
+    "Scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "workspace",
+        "track",
+        "source",
+        "release"
+      ],
+      "properties": {
+        "workspace": {
+          "type": "string"
+        },
+        "track": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "release": {
+          "type": "string"
+        }
+      }
+    },
+    "Vintage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revision",
+        "published_at",
+        "proven_at",
+        "received_at",
+        "revised_at",
+        "proof_ref"
+      ],
+      "properties": {
+        "revision": {
+          "type": "integer"
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "proven_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "received_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "revised_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "proof_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "type": "string",
+          "format": "date"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "entity",
+        "partition",
+        "version",
+        "sha256",
+        "record_count",
+        "evidence",
+        "purpose",
+        "authority",
+        "rights_ref",
+        "retention_ref",
+        "steward",
+        "scenario",
+        "expires_at",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "entity": {
+          "type": "string"
+        },
+        "partition": {
+          "type": "string"
+        },
+        "version": {
+          "const": "0.2"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "record_count": {
+          "type": "integer"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "authority": {
+          "type": "string"
+        },
+        "rights_ref": {
+          "type": "string"
+        },
+        "retention_ref": {
+          "type": "string"
+        },
+        "steward": {
+          "type": "string"
+        },
+        "scenario": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scale",
+        "unit",
+        "unit_version",
+        "basis",
+        "fractional_actual"
+      ],
+      "properties": {
+        "scale": {
+          "type": "string",
+          "enum": [
+            "retail-selling-unit",
+            "benchmark-normalised"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "unit_version": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "fractional_actual": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "category",
+        "measurement",
+        "validity",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "measurement": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "validity": {
+          "$ref": "#/$defs/Span"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Store": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "store",
+        "region",
+        "calendar",
+        "timezone",
+        "validity",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "store": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "calendar": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "validity": {
+          "$ref": "#/$defs/Span"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Assortment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "store",
+        "ranged",
+        "validity",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "ranged": {
+          "type": "boolean"
+        },
+        "validity": {
+          "$ref": "#/$defs/Span"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "TradingDay": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "store",
+        "day",
+        "calendar",
+        "is_open",
+        "opens_at",
+        "closes_at",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "store": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "calendar": {
+          "type": "string"
+        },
+        "is_open": {
+          "type": "boolean"
+        },
+        "opens_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "closes_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "PricePromotion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "store",
+        "validity",
+        "kind",
+        "gbp_per_unit",
+        "promotion",
+        "measurement",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "validity": {
+          "$ref": "#/$defs/Span"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "as-issued",
+            "realised"
+          ]
+        },
+        "gbp_per_unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+              "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "promotion": {
+          "type": "boolean"
+        },
+        "measurement": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Sale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "store",
+        "day",
+        "target",
+        "measurement",
+        "state",
+        "completed",
+        "reconciled",
+        "mature_at",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "target": {
+          "type": "string"
+        },
+        "measurement": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "known-zero",
+            "missing",
+            "invalid",
+            "closed",
+            "unranged"
+          ]
+        },
+        "completed": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+              "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reconciled": {
+          "type": "boolean"
+        },
+        "mature_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Adjustment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "store",
+        "event",
+        "day",
+        "kind",
+        "measurement",
+        "amount",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "event": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "return",
+            "void",
+            "cancellation"
+          ]
+        },
+        "measurement": {
+          "$ref": "#/$defs/Measurement"
+        },
+        "amount": {
+          "type": "string",
+          "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+          "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Stock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "sku",
+        "store",
+        "day",
+        "state",
+        "window_start",
+        "window_end",
+        "expected_intervals",
+        "observed_intervals",
+        "available_intervals",
+        "mask_ref",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "full",
+            "partial",
+            "unavailable",
+            "unknown"
+          ]
+        },
+        "window_start": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "window_end": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "expected_intervals": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "observed_intervals": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "available_intervals": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "mask_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "Origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "origin_id",
+        "cohort",
+        "timezone",
+        "day",
+        "scheduled_at",
+        "cutoff",
+        "deadline",
+        "target",
+        "calendar_policy"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "origin_id": {
+          "type": "string"
+        },
+        "cohort": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "scheduled_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "cutoff": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "target": {
+          "type": "string"
+        },
+        "calendar_policy": {
+          "type": "string"
+        }
+      }
+    },
+    "Attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "attempt_id",
+        "parent_id",
+        "revision",
+        "kind",
+        "state",
+        "started_at",
+        "ready_at",
+        "published_at",
+        "visible_at",
+        "visibility_ref",
+        "failure_code",
+        "terminal_at",
+        "inputs_sha256",
+        "dataset_version",
+        "logic_version",
+        "config_version",
+        "actuals_version",
+        "last_closed_actual"
+      ],
+      "properties": {
+        "origin": {
+          "$ref": "#/$defs/Origin"
+        },
+        "attempt_id": {
+          "type": "string"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revision": {
+          "type": "integer"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "original",
+            "retry",
+            "correction"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "failed",
+            "attempted",
+            "ready",
+            "published",
+            "visible"
+          ]
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ready_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visible_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visibility_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "failure_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "terminal_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inputs_sha256": {
+          "type": "string"
+        },
+        "dataset_version": {
+          "type": "string"
+        },
+        "logic_version": {
+          "type": "string"
+        },
+        "config_version": {
+          "type": "string"
+        },
+        "actuals_version": {
+          "type": "string"
+        },
+        "last_closed_actual": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Series": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sku",
+        "store",
+        "measurement"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string"
+        },
+        "store": {
+          "type": "string"
+        },
+        "measurement": {
+          "$ref": "#/$defs/Measurement"
+        }
+      }
+    },
+    "ForecastRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "snapshot_id",
+        "series",
+        "target",
+        "day",
+        "lead",
+        "state",
+        "reason",
+        "p10",
+        "p50",
+        "p90"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "snapshot_id": {
+          "type": "string"
+        },
+        "series": {
+          "$ref": "#/$defs/Series"
+        },
+        "target": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "lead": {
+          "type": "integer"
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "provided",
+            "missing",
+            "closed",
+            "unranged",
+            "quarantined",
+            "failed",
+            "unsupported"
+          ]
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p10": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+              "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p50": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+              "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "p90": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+              "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "snapshot_id",
+        "attempt",
+        "version",
+        "rows_sha256",
+        "series",
+        "rows"
+      ],
+      "properties": {
+        "snapshot_id": {
+          "type": "string"
+        },
+        "attempt": {
+          "$ref": "#/$defs/Attempt"
+        },
+        "version": {
+          "const": "0.2"
+        },
+        "rows_sha256": {
+          "type": "string"
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Series"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ForecastRow"
+          }
+        }
+      }
+    },
+    "Cohort": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "origin",
+        "series"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.2"
+        },
+        "origin": {
+          "$ref": "#/$defs/Origin"
+        },
+        "series": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Series"
+          }
+        }
+      }
+    },
+    "SnapshotReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "snapshot_id",
+        "version",
+        "attempt_id",
+        "revision",
+        "cohort_sha256",
+        "rows_sha256",
+        "evidence_ref"
+      ],
+      "properties": {
+        "snapshot_id": {
+          "type": "string"
+        },
+        "version": {
+          "const": "0.2"
+        },
+        "attempt_id": {
+          "type": "string"
+        },
+        "revision": {
+          "type": "integer"
+        },
+        "cohort_sha256": {
+          "type": "string"
+        },
+        "rows_sha256": {
+          "type": "string"
+        },
+        "evidence_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "ActualSelection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "actual"
+      ],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": [
+            "eligible",
+            "missing",
+            "immature",
+            "unproven",
+            "ineligible"
+          ]
+        },
+        "actual": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sale"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "Comparator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "origin_id",
+        "series",
+        "target",
+        "day",
+        "lead",
+        "kind",
+        "version",
+        "value",
+        "vintage"
+      ],
+      "properties": {
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "origin_id": {
+          "type": "string"
+        },
+        "series": {
+          "$ref": "#/$defs/Series"
+        },
+        "target": {
+          "type": "string"
+        },
+        "day": {
+          "type": "string",
+          "format": "date"
+        },
+        "lead": {
+          "type": "integer"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "incumbent",
+            "seasonal-naive"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^(?:0|[1-9][0-9]{0,17})(?:\\.[0-9]{0,5}[1-9])?$",
+          "description": "Canonical exact decimal text. Python validators enforce the native decimal envelope."
+        },
+        "vintage": {
+          "$ref": "#/$defs/Vintage"
+        }
+      }
+    },
+    "EvaluationPin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "view_id",
+        "snapshot_id",
+        "cohort_sha256",
+        "actuals_as_of",
+        "actual_policy",
+        "actual_inputs_sha256",
+        "actuals_sha256",
+        "comparator_kind",
+        "comparator_version",
+        "comparator_deadline",
+        "comparators",
+        "evidence_ref"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.2"
+        },
+        "view_id": {
+          "type": "string"
+        },
+        "snapshot_id": {
+          "type": "string"
+        },
+        "cohort_sha256": {
+          "type": "string"
+        },
+        "actuals_as_of": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actual_policy": {
+          "type": "string"
+        },
+        "actual_inputs_sha256": {
+          "type": "string"
+        },
+        "actuals_sha256": {
+          "type": "string"
+        },
+        "comparator_kind": {
+          "type": "string",
+          "enum": [
+            "incumbent",
+            "seasonal-naive"
+          ]
+        },
+        "comparator_version": {
+          "type": "string"
+        },
+        "comparator_deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "comparators": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Comparator"
+          }
+        },
+        "evidence_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "EvaluationRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "forecast",
+        "actual_state",
+        "actual",
+        "comparator",
+        "exclusion"
+      ],
+      "properties": {
+        "forecast": {
+          "$ref": "#/$defs/ForecastRow"
+        },
+        "actual_state": {
+          "type": "string",
+          "enum": [
+            "eligible",
+            "missing",
+            "immature",
+            "unproven",
+            "ineligible"
+          ]
+        },
+        "actual": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sale"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "comparator": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Comparator"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exclusion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "forecast-absent",
+                "comparator-absent",
+                "comparator-late",
+                "comparator-unproven",
+                "actual-ineligible",
+                "actual-missing",
+                "actual-immature",
+                "actual-unproven"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "EvaluationView": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "scope",
+        "view_id",
+        "snapshot_id",
+        "origin_id",
+        "evidence",
+        "purpose",
+        "comparator_kind",
+        "comparator_version",
+        "comparator_deadline",
+        "comparators_sha256",
+        "cohort_sha256",
+        "actuals_as_of",
+        "actual_policy",
+        "actuals_sha256",
+        "expected",
+        "included",
+        "excluded",
+        "rows"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.2"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "view_id": {
+          "type": "string"
+        },
+        "snapshot_id": {
+          "type": "string"
+        },
+        "origin_id": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "comparator_kind": {
+          "type": "string",
+          "enum": [
+            "incumbent",
+            "seasonal-naive"
+          ]
+        },
+        "comparator_version": {
+          "type": "string"
+        },
+        "comparator_deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "comparators_sha256": {
+          "type": "string"
+        },
+        "cohort_sha256": {
+          "type": "string"
+        },
+        "actuals_as_of": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actual_policy": {
+          "type": "string"
+        },
+        "actuals_sha256": {
+          "type": "string"
+        },
+        "expected": {
+          "type": "integer"
+        },
+        "included": {
+          "type": "integer"
+        },
+        "excluded": {
+          "type": "integer"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/EvaluationRow"
+          }
+        }
+      }
+    }
+  }
+}

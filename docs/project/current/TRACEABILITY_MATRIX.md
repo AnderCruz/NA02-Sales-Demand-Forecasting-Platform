@@ -1,6 +1,6 @@
 # NA02 Traceability Matrix
 
-**Revision** 1.2 · **Date** 2026-12-08 · **Phase** 05 · **Activity** Finalisation
+**Revision** 1.3 · **Date** 2026-12-08 · **Phase** 06 · **Task** 06.01
 
 ## Phase 01 assessment retained
 
@@ -266,3 +266,36 @@ P04-AC09: Pass at documentary gate under TR-REVIEW-04 and OWN-04; see [closure](
 | TR5.4-F03 | [Guarded README](../../../README.md), data-free stub tests and [notebook guidance](../../../notebooks/README.md), with owner-reported IDE evidence. |
 | TR5.4-F04 | [Portable approvals and verification record](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md) with exact-source provenance. |
 | TR5.4-F05 | Phase 05 closure, Phase 06 and remote publication remain separate approvals. |
+
+## Phase 06 contract verification overlay
+
+The approved requirement definitions and earlier evidence rows above retain their existing IDs and meanings. This overlay applies to the engineering contract only. [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md)
+
+| Acceptance | Approved linkage | Artefact and verification |
+|---|---|---|
+| AC06-01 | NEDS phase plan, OWN-11, TR5.4-F05 | Ten-element phase plan, closure and baseline evidence P06-BASE. |
+| AC06-02 | FR-01–06, FR-09, FR-15–16, NFR-11, ADR-01–03 | [Field dictionary](../../contracts/data-dictionary-v0.1.md), generated schemas, strict native fields, version test and key/effective-range cases. |
+| AC06-03 | FR-02, FR-07, NFR-01–03, NFR-12, PO-NA02-014/015 | [Contract policy](../../contracts/README.md) plus manifest/expiry, scope, provenance, source authority and withheld-split cases. Runtime authorisation, hard deletion, access audit and data rights approval remain later evidence. |
+| AC06-04 | FR-01–02, FR-06, FR-21, TR-F02 | Gross eight with separate adjustments, explicit actual and stock states, pack/normalised unit tests, no latent labels. |
+| AC06-05 | FR-03–06, FR-16–18, NFR-08/09, ADR-02/03/06 | Receipt and revision as-of tests, future as-issued vs realised plan, DST/day-window cases, immutable origin and attempts, P50 coverage, matched view and exclusions. Operational publishing and metrics remain prospective. |
+| AC06-06 | FR-02, FR-15, NFR-01, NEDS code and verification | Literal fixtures, stable redacted refusals, schema parity, Ruff and Pytest evidence P06-QA. |
+| AC06-07 | ADR-04, TR5.4-F01–F05 | Preservation fingerprints, offline lock and package checks, storage floor, portable patch and manifest under P06-BASE and P06-QA. |
+| AC06-08 | NEDS review and ADP task gate | Compact handover and explicit independent review and Project Owner acceptance pending. |
+
+## Corrective Iteration 02 traceability
+
+| Recommendation | Approved requirement linkage | Verification |
+|---|---|---|
+| TR6-F01 | FR-17–18, TR2-F01 and TR4-F02 | P06-CORR. Frozen expected keys and actuals, counterpart membership/value/version and deadline, denominator and absence verification. |
+| TR6-F02 | FR-03/04/06/14, TR3-F05 and TR4-F03 | P06-CORR. Independent ordered cohort and snapshot binding reject substitution and reduced grids. Distinct revisions keep the original view. |
+| TR6-F03 | FR-03, TR2-F01 and approved D02 | P06-CORR. Both repeated-hour folds, equivalent offsets, deadline and failure/terminal sequence are tested. |
+| TR6-F04 | FR-01–06, TR3-F03 and TR4-F02 | P06-CORR. Canonical decimal boundaries and derived sums, versioned schemas and field inventory, unit and calendar invariants. |
+| TR6-F05 | AC06-01–08, NEDS, ADP and NDS | P06-CORR. Review evidence, preservation, full verification and compact draft package. |
+
+## OWN-13 review and sign-off overlay
+
+| Acceptance | Disposition |
+|---|---|
+| AC06-01–04 | Independent review and Project Owner acceptance for the approved synthetic foundation. |
+| AC06-05–07 | Independent review and Project Owner acceptance of TR6-F01–F05, temporal and forecast corrections, regression evidence and the exact reviewed inventory. |
+| AC06-08 | Independent review and Project Owner sign-off recorded under [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md). The local baseline receipt establishes commit verification separately. Phase 06 closure remains a further decision. |

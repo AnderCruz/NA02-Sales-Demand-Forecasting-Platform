@@ -118,3 +118,20 @@ Phase 04 documentary gate Completed under OWN-04; P04-AC09 satisfied. OWN-05 app
 | §§14–15 | Exact historical records, local variants and recovery remain preserved. Publication and cleanup have separate approval gates. |
 
 [Finalisation record and evidence provenance](../approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
+
+## Phase 05 closure and Phase 06 evidence
+
+| Control | Task evidence |
+|---|---|
+| NEDS task gate and autonomy · ADP | [OWN-11](../approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md) closes Phase 05. A [ten-element plan](NA02_Phase06_Plan_v1.0.md) governs one integrated task. Task validation and Phase 06 completion require distinct evidence and decisions. |
+| Code, testing, documentation and reproducibility | [Contract documentation](../../contracts/README.md), [schema catalogue](../../contracts/schema-v0.1.json) and [traceability](TRACEABILITY_MATRIX.md) document local standard-library validation, synthetic fixtures and offline execution. |
+| NDS and scope | Notebook guidance continues to apply. Contract tests run through the package and existing interpreter. Benchmark acquisition, holdout access, modelling and independent product or operational validation are later gates. |
+| Version control and transfer | The local approved baseline remains the reference. The compact review package contains intended changes and evidence. Grouped commit approval remains explicit. |
+
+## Corrective Iteration 02
+
+[OWN-12](../approvals/NA02_Task06_01_Corrective_Approval_Record_v1.0.md) approves a bounded correction under the existing ten-element Phase 06 plan. Retain v0.1 evidence and review, use v0.2 code and documentation, and record independent reproductions, full regression results and reconstruction evidence. The Project Owner's approval of TR6-F01–F05 covers implementation. Technical review, owner acceptance, any authorised local commit and phase closure remain separate gates. NDS applies and no notebook runs are needed.
+
+## OWN-13 acceptance control
+
+[OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) records independent review and Project Owner acceptance of Task 06.01 and contract revision v0.2. The commit receipt separates actual baseline verification from the approved technical candidate and the governance delta. Phase 06 remains In Development. Source permissions and the separate phase gate retain their approved scope.

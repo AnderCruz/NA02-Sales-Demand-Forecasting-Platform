@@ -1,13 +1,14 @@
 # Nowa Demand Intelligence
 
-NA02 is Nowa Analytics’ sales and demand forecasting project for UK grocery demand planning. The approved design specifies local batch forecasts and a shared projection for a dashboard, CSV exports and a read-only API. Phase 05 is establishing the repository and development environment. Product capabilities remain at the design stage.
+NA02 is Nowa Analytics’ sales and demand forecasting project for UK grocery demand planning. The approved design specifies local batch forecasts and a shared projection for a dashboard, CSV exports and a read-only API. The Project Owner closed Phase 05 under OWN-11. Phase 06 implements and verifies draft data contracts using synthetic engineering fixtures.
 
 ## Project records
 
 - [Current status](docs/project/current/PROJECT_STATUS.md) and [phase plan](docs/project/current/PROJECT_MASTER_PLAN.md)
 - [System architecture](docs/project/current/NA02_System_Architecture_and_Technical_Design_v0.1.md) and [approved ADRs](docs/project/current/ADR_REGISTER.md)
 - [Owner decisions](docs/project/current/DECISION_REGISTER.md), [environment handover](docs/project/approvals/NA02_Task05_03_Handover_v1.0.md) and [skeleton verification](docs/project/approvals/NA02_Task05_04_Handover_v1.0.md)
-- [Engineering instructions](AGENTS.md), [notebook guidance](notebooks/README.md) and [Phase 05 approval record](docs/project/approvals/NA02_Phase05_Finalisation_Record_v1.0.md)
+- [Canonical data contracts](docs/contracts/README.md)
+- [Engineering instructions](AGENTS.md), [notebook guidance](notebooks/README.md) and [OWN-11 and Phase 05 closure](docs/project/approvals/NA02_Phase05_Closure_and_Phase06_Approval_v1.0.md)
 
 ## Development environment
 
