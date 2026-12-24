@@ -1,13 +1,11 @@
 # NA02 repository layout and Phase 05 Codex handover proposal
 
-> Reviewed copy with portable local references. Exact source SHA-256: 5b2ccf42b904a35b86edee9cc27debca414d67180eb484e8e71d79abee45b185.
-
 **Revision** 0.1 · **Date** 2026-12-08 · **Prepared in** Phase 04 / Task 01 · **Target** Phase 05 — Repository & Development Environment  
 **Lifecycle of target phase** Planned · **Execution authority** Requires recorded Phase 04 technical review and explicit Project Owner Phase 05 approval, plus the relevant task/operations approvals.
 
 ## R01 — Proposed canonical layout
 
-Working directory reported by the Project Owner is `<project-root>/` under WSL Linux. Proposed repository slug `NA02-Sales-Demand-Forecasting-Platform` and import namespace `na02`; verify existing repository and owner naming before acting. This is the intended layout after approval. No directory or file below was created on the owner’s machine here. Paths named as later homes do not imply a Phase 05 implementation obligation.
+Working directory reported by the Project Owner is `/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/` under WSL Linux. Proposed repository slug `NA02-Sales-Demand-Forecasting-Platform` and import namespace `na02`; verify existing repository and owner naming before acting. This is the intended layout after approval. No directory or file below was created on the owner’s machine here. Paths named as later homes do not imply a Phase 05 implementation obligation.
 
 ```text
 NA02-Sales-Demand-Forecasting-Platform/

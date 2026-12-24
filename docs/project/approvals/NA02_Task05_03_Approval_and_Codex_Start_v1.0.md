@@ -1,7 +1,5 @@
 # NA02 — Task 05.03 Approval and Codex Start
 
-> Reviewed copy with portable local references. Exact source SHA-256: 7e662bcfd87aedf8a2ce4b29f1a7f64500f6523863200c86cd948c98f2fd1da8.
-
 **Version:** 1.0  
 **Date:** 2026-12-08  
 **Project:** NA02 — Sales & Demand Forecasting / Nowa Demand Intelligence  
@@ -22,7 +20,7 @@ Record this approval in the canonical project records. All five TR5.2 findings i
 
 Deliver a minimal, reproducible CPU-first Python development environment for the existing NA02 scaffold. Reuse the existing compatible Python 3.12 `.venv`, verify the real dependency resolution and runtime, enable Ruff, Pytest and IPykernel, and establish a tested lock and truthful reproduction instructions. A bounded data-free kernel launch and smoke check is treated as part of environment verification, not permission to execute scientific notebooks. No forecast implementation, data acquisition, source qualification, training, GPU work, hosting or commercial validation. DS-08 remains conditional and Track B remains on hold.
 
-Work in `<project-root>/`. Read the active root `AGENTS.md`, the canonical `docs/project/current/` documents, Phase 05 plan, Phase 04 repository handover R01–R04, the full local Task 05.02 handover and approval evidence, and this document. `Current/` and `Archive/` are frozen staging/history, not live instructions. Preserve their original bytes and historical link context. Do not edit other projects or portfolio-wide standards. If the active AGENTS task restriction still names 05.02, reconcile it with this explicit OWN-07 authority before starting authorised writes; do not use historical instructions to expand scope.
+Work in `/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/`. Read the active root `AGENTS.md`, the canonical `docs/project/current/` documents, Phase 05 plan, Phase 04 repository handover R01–R04, the full local Task 05.02 handover and approval evidence, and this document. `Current/` and `Archive/` are frozen staging/history, not live instructions. Preserve their original bytes and historical link context. Do not edit other projects or portfolio-wide standards. If the active AGENTS task restriction still names 05.02, reconcile it with this explicit OWN-07 authority before starting authorised writes; do not use historical instructions to expand scope.
 
 ## 3. Mandatory execution sequence
 
@@ -125,10 +123,10 @@ A Task 05.02 foi executada e **validada no escopo da OWN-06**. A migração reut
 
 ### Technical handover
 
-- **Preservation.** Verified SHA-256 for 139 files in the central `00-Archives/NA02/` snapshot. The snapshot includes all 40 Git-held historical versions and preserves both versions of the 12 differing counterparts. [Archive receipt](NA02_Task05_02_Archive_Receipt_v1.0.md)
-- **Governance and scaffold.** Updated the canonical records, recorded OWN-06 and TR5.1-F01–F05, and established a single active root `AGENTS.md`. All 509 checked relative file links resolved. The TOML, Python syntax and Git ignore checks passed. [Project status](../current/PROJECT_STATUS.md)
-- **Git and environment.** `HEAD`, the index, `.venv/` and `requirements.txt` matched their pre-task fingerprints. Zero entries were staged. The 102 pre-existing tracked deletions remain recorded for separate disposition. The full `git diff --check` still reports the two pre-existing Markdown hard breaks in the frozen staging status file. [Git reconciliation](NA02_Task05_02_Git_Reconciliation.tsv)
+- **Preservation.** Verified SHA-256 for 139 files in the central `00-Archives/NA02/` snapshot. The snapshot includes all 40 Git-held historical versions and preserves both versions of the 12 differing counterparts. [Archive receipt](/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/docs/project/approvals/NA02_Task05_02_Archive_Receipt_v1.0.md)
+- **Governance and scaffold.** Updated the canonical records, recorded OWN-06 and TR5.1-F01–F05, and established a single active root `AGENTS.md`. All 509 checked relative file links resolved. The TOML, Python syntax and Git ignore checks passed. [Project status](/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/docs/project/current/PROJECT_STATUS.md)
+- **Git and environment.** `HEAD`, the index, `.venv/` and `requirements.txt` matched their pre-task fingerprints. Zero entries were staged. The 102 pre-existing tracked deletions remain recorded for separate disposition. The full `git diff --check` still reports the two pre-existing Markdown hard breaks in the frozen staging status file. [Git reconciliation](/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/docs/project/approvals/NA02_Task05_02_Git_Reconciliation.tsv)
 
-[Full British English handover, including commands, exit codes and remaining gates](NA02_Task05_02_Handover_v1.0.md)
+[Full British English handover, including commands, exit codes and remaining gates](/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/docs/project/approvals/NA02_Task05_02_Handover_v1.0.md)
 
 *Provenance note: Appendix B is the supplied summary only. Its absolute WSL paths refer to local evidence to be read by Codex, not attachments or files inspected by Chat.*

@@ -1,7 +1,5 @@
 # NA02 — Task 05.04 Approval and Codex Start
 
-> Reviewed copy with portable local references. Exact source SHA-256: 83805d3450cdeac243c9a267f028aa30aa7bca6cde0eebe5ef176a683507e433.
-
 **Version:** 1.0  
 **Date:** 2026-12-08  
 **Project:** NA02 — Sales & Demand Forecasting / Nowa Demand Intelligence  
@@ -18,7 +16,7 @@ Record OWN-08 and the approved TR5.3-F01–F05 in the canonical decision, eviden
 
 ## 2. Operational authority and boundaries
 
-Use the existing WSL project `<project-root>/`. Read the root `AGENTS.md`, canonical `docs/project/current/` controls and relevant `docs/project/approvals/` evidence, the Phase 05 plan and repository handover R01–R04, and both appendices below. Transfer this approval without modifying its bytes to the canonical approvals area; record its SHA-256 and source. Leave the root transfer original in place and exclude redundant copies from the prospective index.
+Use the existing WSL project `/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/`. Read the root `AGENTS.md`, canonical `docs/project/current/` controls and relevant `docs/project/approvals/` evidence, the Phase 05 plan and repository handover R01–R04, and both appendices below. Transfer this approval without modifying its bytes to the canonical approvals area; record its SHA-256 and source. Leave the root transfer original in place and exclude redundant copies from the prospective index.
 
 Allowed: local observational checks; bounded offline lint, tests, import and data-free kernel verification using existing tools; necessary minimal scaffold/configuration/documentation corrections with reviewed diffs and preserved original evidence; verified archive copies where required within `~/NowaAnalytics-Projects/00-Archives/NA02/`; explicit path-by-path Git index reconciliation and staging of only reviewed, verified changes. Index-only removal of a tracked path is allowed where its disposition is unambiguous, approved by these conditions and preservation is verified. This is not authority to erase any file from disk. Preserve unknown, unrelated, or concurrently edited owner work and leave disputed paths unstaged. No network dependency downloads or new installs, lock regeneration, package replacement, venv rebuild, data acquisition, analytical notebooks, model work, application features, CI execution, spending, or changes to other projects. No commit, amend, tag, branch switch, reset, history rewrite, stash, clean, fetch, pull, push or remote changes. No blanket staging or blanket untracking, no physical removal of staging trees, archives, recovery files or originals. Do not use `git add .`, `git add -A`, `git reset --hard`, `git clean`, or `git rm` without `--cached`. Never force index changes to overcome an unexpected conflict. No hooks or tools that publish or upload content. Use offline, project-scoped tooling and redacted evidence. Stop the affected action if scope, provenance, integrity, resource budget, concurrent change or security is uncertain.
 
@@ -128,7 +126,7 @@ Recommend acceptance of Task 05.03 and TR5.3-F01–F05 on the supplied execution
 
 A Task 05.03 foi **validada** sob a OWN-07. O `uv.lock` foi reproduzido em um ambiente isolado, o `.venv` existente foi preservado e os dois testes passaram. O IPykernel usou o interpretador do NA02, retornou `42` e encerrou normalmente. A Task 05.04 aguarda autorização explícita.
 
-O [handover em Markdown](NA02_Task05_03_Handover_v1.0.md) está reproduzido integralmente abaixo para transferência ao ChatGPT Chat.
+O [handover em Markdown](/home/anderjcruz/NowaAnalytics-Projects/NA02-Sales-Demand-Forecasting-Platform/docs/project/approvals/NA02_Task05_03_Handover_v1.0.md) está reproduzido integralmente abaixo para transferência ao ChatGPT Chat.
 
 # NA02 — Task 05.03 technical handover
 
@@ -170,7 +168,7 @@ The local wrapper `.local/task-05.03/run-uv` used uv 0.13.13 with an isolated ca
 
 | Executed command or probe | Exit and result |
 |---|---|
-| `python3 -I -B -S <task-scratch>/task-05.02/verify.py verify` | 0. Replayed the archive, migration-map, scaffold, link, ignore and baseline checks. The supplied OWN-07 document explains the one new untracked input at preflight. |
+| `python3 -I -B -S /tmp/na02-05.02.Gdycbjg8/verify.py verify` | 0. Replayed the archive, migration-map, scaffold, link, ignore and baseline checks. The supplied OWN-07 document explains the one new untracked input at preflight. |
 | `df -B1 --output=source,size,used,avail,pcent,target . /tmp /mnt/c` and `powershell.exe -NoLogo -NoProfile -NonInteractive -Command <targeted Ubuntu Lxss and DriveInfo query>` | Both 0. Confirmed free space and backing volume with paths redacted. The first registry attempt in the default sandbox returned 1 because WSL interop could not open its socket. |
 | `python3 -I -B -S .local/task-05.03/get-pypi.py` | Default sandbox 1 on DNS. Scoped official-source retry 0. Downloaded and verified the uv wheel and read public package metadata. |
 | `cp -a --reflink=auto -- .venv .local/task-05.03/recovery-venv` and the independent fingerprint comparison | 0. Source and recovery copy matched before package installation. |

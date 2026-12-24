@@ -133,3 +133,45 @@ Phase 04 disposition: OWN-04 resolved D-07 at the design gate and left D-08 open
 | R-31 | Repeated local times and late decisions can distort operational comparisons. Bind instants in UTC, enforce a same-day synthetic deadline and require terminal/readiness evidence for sequential attempts. Retailer-specific DST and overnight policies remain pending. |
 
 The [independent review and provenance](../approvals/NA02_Task06_01_Independent_Review_Provenance_v1.0.md) accepted the fixture controls for R-29–R-31 under [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md). Durable authenticated custody, the missed or late origin denominator, release rights and actual source calendar and measurement qualification remain open for their later authorised gates.
+
+## Task 07.01 qualification risks
+
+| Risk | Control and gate |
+|---|---|
+| R-32 | Licence declaration does not settle raw custody, third-party inputs or publication. Approve purpose, confirm rights/terms and retention before release of the transfer gate. |
+| R-33 | A network failure can consume the small retry headroom, and an unapproved redirect could change the delivery boundary. Use exact pinned object, cumulative accounting, explicit HTTPS delivery host policy and fail-closed idempotence. |
+| R-34 | Unknown cohort alignment, availability and mask/normalisation semantics could misstate evaluation. Freeze prefix membership, require independent custody, release only aggregate support, keep 28-day product semantics and limit subsequent claims if support fails. |
+
+## Task 07.02 active blockers
+
+| Risk | Evidence and disposition |
+|---|---|
+| R-35 | Development can read same-owner synthetic raw and final sentinels and can reverse owner permissions. Require explicit role and effective separation before receipt. |
+| R-36 | Official licence and train metadata are documented. Full-object rights scope and exact delivery route still need their respective checks. Keep transfer HOLD. |
+| R-37 | Isolated offline reader and pressure tests passed in synthetic scope. Real row widths, support, scan cost and physical headroom remain unproven for ingestion. Retain the global stop limits and measure before release. |
+
+See the [DS-08 transfer gates](NA02_DS08_Transfer_Gates_v1.0.md).
+
+## OWN-16 · 21 December 2026
+
+| Risk | Evidence and action |
+|---|---|
+| R-35 | Same-owner synthetic access persists. Owner to resolve custody or consider a separate demonstrator proposal. |
+| R-36 | Whole-file scope and exact delivery remain unresolved. No real access. |
+| R-37 | Synthetic scale and resource checks passed. Actual coverage and support remain unknown. |
+| R-38 | Later README, unavailable external receipts and damaged original environments. Preserve originals and obtain disposition. |
+
+See the [corrective handover](NA02_Task07_02_Corrective_Iteration_01_v1.0.md).
+
+## OWN-17 · 21 December 2026
+
+R-35 to R-38 remain open. The later README history is resolved under R05. External evidence and binary equivalence remain unresolved. The [Iteration 02 handover](NA02_Task07_02_Corrective_Iteration_02_v1.0.md) records the synthetic controls.
+
+| Risk | Evidence and action |
+|---|---|
+| R-39 | A sole operator controls the ledger, witness and receipts. Maintain HOLD until independent controls and review. |
+| R-40 | Expected pins cannot prove origin. Synthetic bindings remain ineligible for admission. Require independently sealed provenance and point-in-time evidence before any operational use. |
+
+## OWN-18 · 21 December 2026
+
+R-35 to R-40 retain their unresolved real-use and preservation conditions. The synthetic closure of F06 and F07 leaves independent control and provenance of any real receipt open. No archive loss inferred. See the [consolidated update](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) for the remaining owner decisions.

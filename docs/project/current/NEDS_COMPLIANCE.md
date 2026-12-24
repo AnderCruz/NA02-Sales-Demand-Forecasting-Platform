@@ -135,3 +135,19 @@ Phase 04 documentary gate Completed under OWN-04; P04-AC09 satisfied. OWN-05 app
 ## OWN-13 acceptance control
 
 [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) records independent review and Project Owner acceptance of Task 06.01 and contract revision v0.2. The commit receipt separates actual baseline verification from the approved technical candidate and the governance delta. Phase 06 remains In Development. Source permissions and the separate phase gate retain their approved scope.
+
+## Phase 06 closure and Phase 07 documentary gate
+
+[OWN-14](../approvals/NA02_Phase06_Closure_and_Phase07_Approval_v1.0.md) closes the synthetic contract phase. The [ten-element Phase 07 plan](NA02_Phase07_Plan_v1.0.md) and [Task 07.01](NA02_Phase07_Task_Status.md) limit execution to documentary qualification. Source/evaluator permissions, live acquisition, role enforcement and empirical coverage remain future decisions. Offline baseline and NDS safeguards continue to apply; no notebook runs were needed.
+
+[OWN-15](../approvals/NA02_Task07_02_Conditional_Acquisition_Approval_v1.0.md) maintains the existing ten-element Phase 07 plan and integrates the five proof gates in Task 07.02. The [DS-08 transfer gates](NA02_DS08_Transfer_Gates_v1.0.md) distinguish synthetic verification, blocked transfer and planned structural evidence. The existing environments and NDS scope remain protected. No phase or admission transition occurred.
+
+21 December 2026 · [OWN-16](../approvals/NA02_Task07_02_OWN16_Corrective_Approval_v1.0.md) · The [corrective handover](NA02_Task07_02_Corrective_Iteration_01_v1.0.md) covers NEDS §§3–7, 10 and 14–18. Offline recovery and synthetic checks passed with preserved originals. Access control, source rights, environment history and external archive verification remain incomplete. No notebook, modelling or deployment scope.
+
+## Task 07.02 · OWN-17 · 21 December 2026
+
+[Iteration 02 handover](NA02_Task07_02_Corrective_Iteration_02_v1.0.md) extends the Iteration 01 evidence for NEDS v1.1 §§3–7, 10 and 14–18. ADP v1.0 execution remains within one task and existing resources. NDS v1.0 remains applicable. No notebooks, kernels or dependencies changed. Real-data gates and full preservation remain open.
+
+## Task 07.02 · OWN-18 · 21 December 2026
+
+[OWN-18](../approvals/NA02_Task07_02_OWN18_Acceptance_v1.0.md) confines this NEDS v1.1 and ADP v1.0 checkpoint to governance and evidence. No implementation, environment, contracts or notebooks changed. NDS v1.0 remains applicable. Prior tests retain their dates. See the [consolidated update](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md).

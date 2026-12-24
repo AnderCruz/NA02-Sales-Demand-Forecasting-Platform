@@ -1,7 +1,5 @@
 # NA02 — Task 05.03 technical handover
 
-> Reviewed copy with portable local references. Exact source SHA-256: cecc8a4036953896f923eb8f482c95baa93f54ee46e4d456baea27f382ecf274.
-
 **Date** 8 December 2026 · **Product** Nowa Demand Intelligence
 
 **Authority** OWN-07 and TR5.2-F01–F05 · **Phase 05** In Development · **Task 05.03** Validated, pending technical and Project Owner review
@@ -40,7 +38,7 @@ The local wrapper `.local/task-05.03/run-uv` used uv 0.13.13 with an isolated ca
 
 | Executed command or probe | Exit and result |
 |---|---|
-| `python3 -I -B -S <task-scratch>/task-05.02/verify.py verify` | 0. Replayed the archive, migration-map, scaffold, link, ignore and baseline checks. The supplied OWN-07 document explains the one new untracked input at preflight. |
+| `python3 -I -B -S /tmp/na02-05.02.Gdycbjg8/verify.py verify` | 0. Replayed the archive, migration-map, scaffold, link, ignore and baseline checks. The supplied OWN-07 document explains the one new untracked input at preflight. |
 | `df -B1 --output=source,size,used,avail,pcent,target . /tmp /mnt/c` and `powershell.exe -NoLogo -NoProfile -NonInteractive -Command <targeted Ubuntu Lxss and DriveInfo query>` | Both 0. Confirmed free space and backing volume with paths redacted. The first registry attempt in the default sandbox returned 1 because WSL interop could not open its socket. |
 | `python3 -I -B -S .local/task-05.03/get-pypi.py` | Default sandbox 1 on DNS. Scoped official-source retry 0. Downloaded and verified the uv wheel and read public package metadata. |
 | `cp -a --reflink=auto -- .venv .local/task-05.03/recovery-venv` and the independent fingerprint comparison | 0. Source and recovery copy matched before package installation. |

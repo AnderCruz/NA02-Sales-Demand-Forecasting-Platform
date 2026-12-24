@@ -44,3 +44,7 @@ Update the typed records, input selectors, forecast validators and generated sch
 ## Contract acceptance under OWN-13
 
 [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) accepts the integrated task and revised contracts after independent testing. The plan retains AC06-01–08, with independent review and owner sign-off recorded in the canonical approval. Verify the single local baseline and its governance delta, then obtain a separate owner decision before closing Phase 06. Phase 07 remains unauthorised.
+
+## Phase closure under OWN-14
+
+[OWN-14](../approvals/NA02_Phase06_Closure_and_Phase07_Approval_v1.0.md) approves the exact local baseline and closes Phase 06 for synthetic engineering after independent review. Contract revision v0.2 remains the reference. Phase 07 documentation is governed by the [Phase 07 plan](NA02_Phase07_Plan_v1.0.md).

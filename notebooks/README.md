@@ -13,3 +13,7 @@ For an authorised notebook, record the input and environment versions, configura
 ## Data and outputs
 
 Use approved, versioned inputs through the project’s authorised storage paths. Keep secrets, restricted data and final holdout material outside notebooks and their outputs. Clear outputs before versioning unless they have been explicitly reviewed and cleared. Keep generated artefacts and notebook checkpoints local.
+
+## [Notebook 01 · Synthetic source readiness](01_synthetic_source_readiness.md)
+
+Use the verified recovery profile for this DS-07 exercise. The earlier kernel record above is historical. Keep execution outputs in a private working copy.

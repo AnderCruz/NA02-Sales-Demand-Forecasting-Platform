@@ -9,7 +9,7 @@ Nowa Demand Intelligence is a data engineering and applied machine learning proj
 
 The objective is not simply to predict sales, but to build a decision-support platform that connects forecasting science with the practical requirements of demand planners, category managers and retail operations teams.
 
-**Development status:** Phase 07 — Data Acquisition & Integration is In Development. The data foundation has been implemented and validated using synthetic engineering fixtures. Real-data acquisition is conditionally authorised; no successful real-data receipt, trained model, predictive accuracy or commercial deployment has yet been established in the supplied evidence.
+**Phase 07 and Task 07.02 are In Development.** DS-08 acquisition and real reading remain on **HOLD** under OWN-17. Only synthetic engineering and a retrospective rehearsal have been authorised. There has been no real receipt, model training, predictive evaluation or deployment.
 
 ## Contents
 
@@ -115,7 +115,7 @@ See the [contract specification](docs/contracts/README.md), [field dictionary](d
 | Source / track | Scope and current position |
 | --- | --- |
 | DS-07 | Deterministic synthetic fixtures for engineering and contract verification only |
-| DS-08 — FreshRetailNet-LT v1.0 | Candidate public grocery benchmark; documentary qualification completed, acquisition conditional and definitive admission pending |
+| DS-08 — FreshRetailNet-LT v1.0 | Conditional Track A candidate. Documentary assessment completed. Transfer on HOLD and source admission pending |
 | Track A | Research and engineering demonstrator; scientific conclusions limited to the authorised and qualified evidence |
 | Track B | Representative UK retailer shadow pilot; on hold pending a sponsor, appropriate data rights, comparable incumbent forecasts and pilot approval |
 
@@ -123,22 +123,22 @@ The DS-08 candidate has documented normalised observed sales and stockout inform
 
 ## Implementation status
 
-**Evidence snapshot: 9 December 2026.** Six of fourteen NEDS project phases are formally completed. The current authorised activity is Task 07.02 under OWN-15; the latest verified committed technical baseline is the Phase 06 data foundation.
+**Evidence as of 21 December 2026.** Six of fourteen NEDS phases are complete. Phase 06 remains the approved technical baseline. The later README-only commit is retained as a historical documentation change. [OWN-17](docs/project/approvals/NA02_Task07_02_OWN17_Corrective_Approval_v1.0.md) covers only Task 07.02 Corrective Iteration 02.
 
 | Capability | Evidence / status |
 | --- | --- |
 | Project requirements and architecture | 49 requirements and eight approved architectural decision records |
-| Development environment | Locked Python 3.12 profile, uv, Ruff, Pytest and verified notebook interpreter |
+| Development environment | Recovered isolated CPython 3.12.16 and pip 26.3 for synthetic checks. Original environments preserved |
 | Canonical data contracts | v0.2 accepted for synthetic engineering |
-| Automated tests | 94 passed locally, including 38 focused regressions; 93 reproduced in independent review |
+| Automated tests | On 21 December 2026, Iteration 01 passed 163 local tests. Iteration 02 passed 196 including 33 new regressions |
 | Data source qualification | Task 07.01 completed in the documentary scope |
-| Acquisition and integration | Task 07.02 conditionally authorised; real transfer depends on rights, custody and technical preflight |
+| Acquisition and integration | HOLD pending whole-file rights, custody, route evidence, fresh independent review and explicit release |
 | Real-data EDA and features | Planned |
 | Model training, evaluation and promotion | Planned |
 | Dashboard, exports, API and MLOps | Planned; no deployed service |
 | Commercial validation | Pending; Track B on hold |
 
-The test count is a dated evidence snapshot, not a live CI badge. Independent review did not reproduce the editable-package metadata test in the owner's exact environment. Passing synthetic tests demonstrates the tested engineering behaviour, not forecasting accuracy or production readiness. The [current project status](docs/project/current/PROJECT_STATUS.md) and approved decisions govern subsequent execution.
+The 38 focused tests are part of the original 94. These dated local results cover engineering behaviour only. The [single-operator retrospective proposal](docs/project/current/NA02_DS08_Retrospective_Rehearsal_v1.0.md) was rehearsed using synthetic dates and structural counts. The last 56 dates remained unused. Independent custody and blinded evaluation remain unproven. The [current project status](docs/project/current/PROJECT_STATUS.md) governs further work.
 
 ## Technology stack
 
@@ -147,8 +147,8 @@ The test count is a dated evidence snapshot, not a live CI badge. Independent re
 | Language and environment | Python 3.12, Ubuntu WSL2, uv, Git | Verified local development profile |
 | Domain and contracts | Python dataclasses, Decimal, enums, datetime, JSON Schema | Implemented in v0.2 |
 | Analytics | NumPy, Pandas, scikit-learn | Present in retained environment; scientific model work pending |
-| Data access | Parquet, DuckDB 2.0.1 | Isolated reader conditionally approved; installation not yet evidenced |
-| Scientific notebooks | Jupyter / IPykernel | Kernel verified; scientific notebooks planned |
+| Data access | Parquet, DuckDB 2.0.1 | Recovered isolated reader verified offline with synthetic inputs only |
+| Scientific notebooks | Jupyter / IPykernel | Earlier kernel verification is historical. Scientific notebooks planned |
 | Testing and quality | Pytest, Ruff | Verified local test tooling |
 | Statistical and ML modelling | StatsForecast and LightGBM candidates | Future evaluation and dependency approval |
 | Deep learning | PyTorch-based candidates | Conditional future assessment |
@@ -196,7 +196,9 @@ Reusable domain logic belongs in tested Python modules. Notebooks are intended f
 
 ## Development environment
 
-The verified target is CPython 3.12 on Linux x86-64, tested with CPython 3.12.3 on Ubuntu WSL2. The existing project interpreter is `.venv/bin/python`. [uv.lock](uv.lock) records the retained baseline, development and notebook dependency groups. The project runtime dependency list remains empty. The original [requirements.txt](requirements.txt) records the pre-install inventory.
+The historical Linux x86-64 profile used CPython 3.12.3 on Ubuntu WSL2. That interpreter is unavailable here. Preserve the original `.venv/bin/python` and recovery copies. The checks below require a working original profile. For current synthetic verification use the recovered isolated profiles in the [Iteration 02 handover](docs/project/current/NA02_Task07_02_Corrective_Iteration_02_v1.0.md). Bootstrap and downloads remain outside OWN-17.
+
+[uv.lock](uv.lock) records the retained baseline, development and notebook dependency groups. The project runtime dependency list remains empty. The original [requirements.txt](requirements.txt) records the pre-install inventory.
 
 Use the verified uv 0.13.13 executable at `.local/task-05.03/tools/uv` with a locally available CPython 3.12 executable. If using a PATH alternative, verify its official provenance and version before use. The Linux x86-64 wheel and its SHA-256 are recorded in the handover. Use the public PyPI index and its official wheel host for an authorised bootstrap. [Official uv distribution](https://pypi.org/project/uv/0.13.13/)
 

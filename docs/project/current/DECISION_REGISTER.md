@@ -165,3 +165,293 @@ Phase 05 closure, Phase 06, physical cleanup and remote publication require sepa
 | ID | Decision |
 |---|---|
 | OWN-13 | The Project Owner accepted Task 06.01, Corrective Iteration 02, v0.2 for synthetic engineering and TR6-F01–F05 following independent review. The approved projected tree is `c96f618da6872cdf2a3a9ddaae5116ce36a5d588`. The owner authorised a single conditional local commit with the documented governance-only delta. Phase 06 closure and any Phase 07 work require further explicit approval. [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) |
+
+## OWN-14 closure and Phase 07 authority
+
+| ID | Decision |
+|---|---|
+| OWN-14 | Project Owner accepted the definitive Phase 06 baseline, closed that phase and approved the Phase 07 plan and documentary Task 07.01. DS-08 remains conditional. Real data, installation, spending, Git writes and later tasks require explicit authority. [OWN-14](../approvals/NA02_Phase06_Closure_and_Phase07_Approval_v1.0.md) |
+| D07.02-01–05 | Proposed decisions only. Exact source/transfer, rights/retention, single reader, cohort/custody and admission scope remain pending. HOLD for acquisition. [Decision proposal](NA02_DS08_Acquisition_and_Dependency_Plan_v1.0.md) |
+
+## OWN-15 conditional acquisition decision
+
+| ID | Current decision |
+|---|---|
+| OWN-15 | Task 07.01 and TR7.1-F01–F05 accepted. D07.02-01–05 approved with mandatory pre-transfer evidence and limits. [OWN-15](../approvals/NA02_Task07_02_Conditional_Acquisition_Approval_v1.0.md) |
+| D07.02-01 | One pinned train object and bounded transfer approved conditionally. Delivery and release remain gated. |
+| D07.02-02 | Private purpose, attribution and retention accepted. Rights resolution and steward designation remain necessary. |
+| D07.02-03 | Exact DuckDB 2.0.1 wheel and isolated preflight approved. Canonical lock and environment protected. |
+| D07.02-04 | Prefix-only membership and custody controls approved. Named roles and effective separation remain open. |
+| D07.02-05 | Restricted adapter and structural scope approved. Admission, alternate source and new claims remain gated. |
+
+## OWN-16 · 20 December 2026 · recorded 21 December
+
+[OWN-16](../approvals/NA02_Task07_02_OWN16_Corrective_Approval_v1.0.md) approves TR7.2-F01–F05 and the following corrective decisions. The [corrective handover](NA02_Task07_02_Corrective_Iteration_01_v1.0.md) records the results.
+
+| Decision | Approved boundary |
+|---|---|
+| D07.02-R01 | Reconcile and recover offline into new paths. Preserve the README-only commit pending disposition. |
+| D07.02-R02 | Test custody with synthetic sentinels and propose an alternative. No design change. |
+| D07.02-R03 | Reassess public documentation and metadata only. No resolver or onward probe. |
+| D07.02-R04 | Correct the DS-08 boundary and repeat verification. Fresh review and explicit authority remain necessary for real transfer. |
+
+## OWN-17 · 21 December 2026
+
+[OWN-17](../approvals/NA02_Task07_02_OWN17_Corrective_Approval_v1.0.md) accepts Iteration 01 for synthetic engineering. [Iteration 02 handover](NA02_Task07_02_Corrective_Iteration_02_v1.0.md) records the implementation.
+
+| Approved decision | Disposition |
+|---|---|
+| D07.02-R05 | Retain the historical README commit and review its update independently. Phase 06 reference preserved. |
+| D07.02-R06 | Use the recovered profile for synthetic work. Record unavailable snapshots and historical differences separately. |
+| D07.02-R07 | Address TR7.2-F06 and TR7.2-F07 with controlled reservations, explicit provenance and regression evidence. |
+| D07.02-R08 | Write and rehearse the single-operator alternative. Adoption deferred. Preserve HOLD. |
+
+## OWN-18 · 21 December 2026
+
+[OWN-18](../approvals/NA02_Task07_02_OWN18_Acceptance_v1.0.md) records the Project Owner decision. The [consolidated update](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) retains the existing custody rule, the final-period restriction and the release stop.
+
+| Decision | Outcome |
+|---|---|
+| D07.02-R09 | Iteration 02 accepted. TR7.2-F06 and TR7.2-F07 closed for synthetic engineering only. Addendum accepted as a dated record. |
+| D07.02-R10 | No independently controlled arrangement evidenced at zero additional cost. No appointments or protocol changes. |
+| D07.02-R11 | Neither original checksum index located. Preserve the 9 December results separately from the 157 currently unverified members. |
+| D07.02-R12 | Whole-file authority and exact destination remain unresolved. Questions drafted and withheld. |
+
+## OWN-19 · 21 December 2026
+
+[OWN-19](../approvals/NA02_Task07_02_OWN19_DS07_Planning_Decision_v1.0.md) records the owner decision. The [Phase 07 plan v1.1](NA02_Phase07_Plan_v1.1.md) amendment preserves v1.0 and the original criteria.
+
+| Decision | Outcome |
+|---|---|
+| D07.02-R13 | Accept the OWN-18 report and end that review. Keep TR7.2-F06 and TR7.2-F07 closed for synthetic engineering. Suspend archive searches pending new evidence. |
+| D07.02-R14 | Plan a minimal DS-07 integration record, with a separate decision required before execution or synthetic-scope closure. |
+| D07.02-R15 | Defer empirical validation and keep DS-08 on HOLD. Preserve custody, unused final dates and both unsent questions. Reconsider only on material new evidence or a separately approved design change. |
+
+## OWN-20 · 21 December 2026
+
+[OWN-20](../approvals/NA02_Task07_02_OWN20_DS07_Integration_v1.0.md) records the Project Owner decision under the [accepted v1.1 plan](NA02_Phase07_Plan_v1.1.md).
+
+| Decision | Scope |
+|---|---|
+| D07.02-R16 | Accept OWN-19 and v1.1. Retain all original criteria, deferred requirements and the separate preservation exception. |
+| D07.02-R17 | Authorise one offline DS-07 integration, deliberate duplicate refusal and clean replay with unchanged synthetic inputs and validators. |
+| D07.02-R18 | Submit a single technical record for independent review. The Project Owner reserves the synthetic milestone decision. |
+
+## OWN-21 · 21 December 2026
+
+[OWN-21](../approvals/NA02_Task07_02_OWN21_DS07_Closure_v1.0.md) resolves the milestone decision reserved under D07.02-R18.
+
+| Decision | Project Owner disposition |
+|---|---|
+| D07.02-R19 | Accept OWN-20 and the independent review. Close only the integrated DS-07 synthetic engineering milestone under the [Phase 07 plan v1.1](NA02_Phase07_Plan_v1.1.md). |
+| D07.02-R20 | Retain the eight original criteria, five gate results, eight deferrals and open archive and environment exceptions. DS-08 remains on HOLD. |
+| D07.02-R21 | Update governance only, publish one brief receipt and stop. All earlier restrictions continue. Task 07.02 and Phase 07 remain In Development. |
+
+## OWN-22 · 21 December 2026
+
+[OWN-22](../approvals/NA02_Task07_02_OWN22_DS08_Reassessment_v1.0.md) · Documentary review within Task 07.02.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R22 | Accept OWN-21. Keep the integrated DS-07 milestone closed and all outstanding obligations open. |
+| D07.02-R23 | Retain [OWN-22 §R23, Drafts A and B](https://drive.google.com/file/d/1WgkIJuGibmyO-eB_Z7z3K7EGIwFoZDdf/view) in the official exchange. No contact or delivery probe. |
+| D07.02-R24 | Retain independent custody for protected assessment. No approval of a single-operator design or transfer. |
+| D07.02-R25 | Carry the external preservation and historical environment exceptions without further investigation. |
+
+## OWN-23 · 21 December 2026
+
+[OWN-23](../approvals/NA02_Task07_02_OWN23_Single_Operator_Assessment_v1.0.md) · The Project Owner authorises assessment only.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R26 | Accept OWN-22. Record sole development and operation by the Project Owner. Preserve DS-07 milestone closure and all unresolved controls. |
+| D07.02-R27 | Assess a retrospective, unblinded development study. Independent custody remains mandatory for protected assessment. |
+| D07.02-R28 | Compare documentary candidates using common evidence requirements. No selection or acquisition. |
+| D07.02-R29 | Recommend B with C1 for documentary qualification. C2 requires a food-service scope decision. The amendment remains a proposal pending review. |
+
+## OWN-24 · 21 December 2026
+
+[OWN-24](../approvals/NA02_Task07_02_OWN24_Method_B_C1_Qualification_v1.0.md) · Separate design authority and documentary qualification.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R30 | Accept OWN-23 and its independent review. Preserve DS-03 as UCI 502. At each cut-off freeze the latest eligible same-weekday reference for each target weekday. |
+| D07.02-R31 | Approve the separate 196-date Method B design for a separately qualified new source. Preserve the protected 252-date protocol. No execution. |
+| D07.02-R32 | Complete C1 documentary qualification only. No transfer, source admission or substitution. |
+| D07.02-R33 | Recommend HOLD for a bounded acquisition proposal. Stop for independent review. |
+
+## OWN-25 · 21 December 2026
+
+[OWN-25](../approvals/NA02_Task07_02_OWN25_C1_Manual_Plan_v1.0.md) · No transfer or execution authority.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R34 | Accept OWN-24 and its review. Preserve exploratory Method B, the original protected design and all prior restrictions. |
+| D07.02-R35 | Reconcile DS-08 read-only. C1 remains unallocated pending an explicit owner decision on scope. |
+| D07.02-R36 | Retain HOLD for the owner-operated manual ZIP plan. No cleared route, receipt or resource authority. |
+| D07.02-R37 | Review the contributor enquiry internally. Keep it unsent. Stop for independent review. |
+
+## OWN-26 · 21 December 2026
+
+[OWN-26](../approvals/NA02_Task07_02_OWN26_C1_Contact_and_Manual_Access_v1.0.md) · Planning and public documentation only.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R38 | Accept OWN-25 and the independent review. Retain the dated reconciliation. |
+| D07.02-R39 | Approve one shared planning ceiling with separate source accounting. Preserve charges. C1 is unallocated. No implementation. |
+| D07.02-R40 | Identify the repository intermediary and unresolved manual access conditions for C1 V1 only. |
+| D07.02-R41 | Maintain HOLD for C1 and DS-08. Return one report and stop for independent review. |
+
+One planning ceiling covers 500,000 cumulative materialised analytical rows across DS-08 and C1, with separate accounting by source. Unallocated rows equal the ceiling less all charges to date and the unspent portions of all approved earmarks. Deduct an earmark on approval. As it is used, increase charges and reduce its outstanding part equally. Count each charge once, including chargeable intermediates, reruns and failed attempts. Preserve prior charges and never assign the same balance twice. Account separately for scans, transfer bytes and storage.
+
+## OWN-27
+
+21 December 2026 · [OWN-27](https://drive.google.com/file/d/1e0mWjh_ThD5qRaHQ02DOHutTS2G85Cc4/view) records D07.02-R42–R45. The owner accepted OWN-26 and its review. ChatGPT used the single authorised contact on the owner’s behalf. Mendeley Support acknowledged enquiry `261222-003180`. The contributor was not contacted. The 24-hour response target is an estimate. No substantive answer has been supplied for assessment. The exception is exhausted. No resubmission, follow-up or mailbox monitoring.
+
+## OWN-28
+
+21 December 2026 · The [OWN-28](https://drive.google.com/file/d/1vnr_ii9wEbzOVcRxiw9sYJFOThKSp4qF/view) assessment is the operational addendum to [Phase 07 plan v1.1](NA02_Phase07_Plan_v1.1.md). The references below index the approved documentary scope. Recommendations confer no execution or release authority.
+
+| Decision | Recorded change |
+|---|---|
+| D07.02-R46 | Reuse only the documented quality checks and distinctions between missing, closed and stock-constrained observations. Prior exposure is recorded at aggregate level only. Outcome visibility is unknown. Keep the NA03 object sealed. DS-08 cannot be relabelled under Method B. Reuse would require both projects’ authority, whole-file rights and upstream exclusion of protected periods. |
+| D07.02-R47 | Retain the [source mapping](DATA_SOURCE_REGISTER.md#own-28) and the single comparison in the addendum. No selection, substitution or admission. |
+| D07.02-R48 | Apply the decision path below. New evidence must support scientific fit, rights, exposure controls and operational feasibility together. |
+| D07.02-R49 | Maintain one decision record and report material changes only. Link prior evidence, keep explicit stops and independent review, and avoid repeated research, checks or approvals for unchanged findings. NEDS v1.1, ADP v1.0 and NDS v1.0 remain in force. |
+
+### Delivery decisions
+
+1. On a supplied, redacted C1 reply, assess only the new evidence under R44 for the exact V1 object, permission, delivery chain, retries, length, integrity and referral. Source methodology still needs evidence. Silence changes nothing. On material new official M5 evidence, reassess only that route. Present at most one viable candidate and one bounded decision request. Otherwise identify the missing evidence and pause.
+2. A future request must pin a training-only object, rights, access boundaries, retention, digest, size, cumulative bytes, storage, reader and bounded row budget. Keep acquisition, inspection, allocation, execution, admission and phase progression separate. The [OWN-26 planning ceiling](../approvals/NA02_Task07_02_OWN26_C1_Contact_and_Manual_Access_v1.0.md) covers DS-08 and C1 only. No allocation or extension to M5. Retain all limits and prefer streamed summaries by lead with replay charged explicitly.
+3. Optional engineering requires separate technical approval before any fixture, code, test or scoring. A synthetic seasonal naïve benchmark could cover known answers, missing weekdays, late receipts, stock constraints and matched coverage by lead. Preserve the closed DS-07 milestone. No empirical claim.
+
+Keep the [196-date exploratory design](../approvals/NA02_Task07_02_OWN24_Method_B_C1_Qualification_v1.0.md), the protected 252-date protocol with its final 56 dates, supplier evaluation exclusion and all original gates. Rights, custody, delivery route, real receipt, quality, representativeness, empirical validation and admission remain deferred. Stop for independent review of material changes.
+
+## OWN-29
+
+21 December 2026 · The Project Owner approved `OWN29.md` in the [OWN-29 implementation package](https://drive.google.com/file/d/1cCjiH4wzhbuuJDS1RbXuWhBX_yazJA3P/view). The [evidence log](EVIDENCE_LOG.md) records the local results and handover under P07-29.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R50 | Accept the [OWN-28 plan](https://drive.google.com/file/d/1vnr_ii9wEbzOVcRxiw9sYJFOThKSp4qF/view), [receipt](https://drive.google.com/file/d/1KHc2dyvn9Y63h8Z1Q_B2k1MjB-4rZTpX/view) and [independent review](https://drive.google.com/file/d/1Ux52xe114PrrbJCxUQYfq2ADb743eoqb/view). The earlier DS-07 integration milestone stays closed. |
+| D07.02-R51 | Authorise one offline seasonal naïve point comparison with fictional DS-07 inputs. Retain v0.2 contracts and source policy. No training or empirical inference. |
+| D07.02-R52 | Integrate the three additions, run focused tests and Ruff and compare two independent processes. Local verification passed after import layout and fixture default corrections. Stop for independent review. |
+| D07.02-R53 | Keep C1, DS-08, M5 and Track B on HOLD. Preserve the 252-date protocol, protected final 56 dates, supplier evaluation exclusion, exceptions and allocation rules. The 196-date Method B study remains a design. Task 07.02 and Phase 07 remain In Development. |
+
+## OWN-30
+
+21 December 2026 · [OWN-30](https://drive.google.com/file/d/1TyXgBlukS6cVAqRyg8_BS1ZOWEFxWfiX/view) closes the review of OWN-29. See P07-30-ACCEPT in the [evidence log](EVIDENCE_LOG.md).
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R54 | Accept OWN-29 and its [independent review](https://drive.google.com/file/d/1R6m1jI_q2ruJGqgID1KwxVmfl4UcGtkC/view), including the three lint corrections. Retain the final file identities and keep the original ZIP as historical evidence. Seasonal naïve validation is complete for synthetic timing, arithmetic and replay only. No empirical result or model selection. |
+| D07.02-R55 | C1, DS-08, M5 and Track B remain on HOLD. Reassess only material new evidence. No further contact, monitoring or automatic release. |
+
+## OWN-31
+
+21 December 2026 · [OWN-31](https://drive.google.com/file/d/1bWladP_UPVAdVxwddmu-VwQU6Yw8m5xE/view) authorises one documentary reconciliation. The following references index that decision. The proposed design and limits remain subject to review.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R56 | Prioritise the separate [pilot plan](NA02_PHASE_07_WORK_START.md#own-31) for one online retailer. Retain the multi-shop objective, protected 252-date protocol including its final 56 dates and supplier evaluation exclusion. |
+| D07.02-R57 | Record [UCI 352](DATA_SOURCE_REGISTER.md#own-31) as suitable for planning only. Preserve DS-03 as UCI 502. No observation, admission, contract change or inference of fulfilled sales. |
+| D07.02-R58 | Compare the proposal with the [OWN-26 ceiling](../approvals/NA02_Task07_02_OWN26_C1_Contact_and_Manual_Access_v1.0.md). DS-08 and C1 alone are in scope. No UCI allowance, reservation, counter access or budget change. |
+| D07.02-R59 | Record the proposed acquisition and integration sequence at €0. Stop for review of accounting and reader feasibility. Acquisition, inspection and execution remain on HOLD. No technical authority or phase progression. |
+
+All [Task 07.02 results](TRACEABILITY_MATRIX.md#own-31), deferrals and prior restrictions stand. No Mendeley dependency.
+
+## OWN-32
+
+22 December 2026 · Recorded under [OWN-32](https://drive.google.com/file/d/1cVO5o8KypPKkreCytL2BndwmXjXsWw40/view) dated 21 December. The Project Owner approved TR7.2-F08 and TR7.2-F09 for a bounded exercise within Task 07.02. See [local evidence](EVIDENCE_LOG.md#own-32).
+
+| Decision | Authority and local disposition |
+|---|---|
+| D07.02-R60 | Accept the [OWN-31 plan](https://drive.google.com/file/d/1bWladP_UPVAdVxwddmu-VwQU6Yw8m5xE/view), [receipt](https://drive.google.com/file/d/1Q-kjMJvuvLnYf6uihY64wiv9uVcYd_oz/view) and [independent review](https://drive.google.com/file/d/1j9lgAJDztfEbfJ1Uf_XLEYaUXn_pSYcQ/view). Retain all eight original results, the multi-shop scope, the protected 252 dates including the final 56 and the supplier evaluation exclusion. |
+| D07.02-R61 | TR7.2-F08 · Simulate a shared ceiling with fictional accounts in private journals. Charge plus unspent earmarks must stay within 500,000. The mock third account grants no UCI allocation. OWN-26 still covers DS-08 and C1 only. |
+| D07.02-R62 | TR7.2-F09 · Exercise a fixed invented XLSX profile offline using the standard library. No external workbook or source approval. |
+| D07.02-R63 | TR7.2-F09 · Accumulate 28 summaries without a dense pair table. Reconcile failures, resources and clean replay. The assumed mature issue day differs from the accepted comparator. Retain both scope boundaries and stop for independent review. |
+
+UCI 352 acquisition, inspection, allocation and admission remain on HOLD alongside C1, DS-08, M5 and Track B. No change to contracts, benchmark, source policy or earlier exceptions.
+
+## OWN-33
+
+22 December 2026 · [OWN-33](https://drive.google.com/file/d/1aMObV20vNfdC1Q4uDA2sJAdnscySMFgy/view) · Project Owner approval within Task 07.02. See the [local evidence](EVIDENCE_LOG.md#own-33) for the scope of the results.
+
+| Decision | Approved scope and disposition |
+|---|---|
+| D07.02-R64 | Accept the [OWN-32 integration](https://drive.google.com/file/d/1tZe0CfP2_GSlo-Xi26RytpzrdLpCD2WS/view) for synthetic engineering and the [independent review](https://drive.google.com/file/d/1lw-x0JAp2tT2kqIvM6-RqSMsiWVWkNCM/view). Preserve the earlier implementation, evidence, v0.2 contracts and accepted Seasonal Naïve comparator. |
+| D07.02-R65 | TR7.2-F10 · Require references strictly before issue and available by the cut-off. Freeze the cohort on the same basis. At origin 140 only 139 earlier dates exist. Keep targets fixed and flag insufficient history if 140 complete dates are required. |
+| D07.02-R66 | TR7.2-F11 · Validate bounded invented workbooks before releasing rows. Keep positive eligible invoiced units distinct from completed sales and latent demand. Preserve unknown days. No external workbook clearance. |
+| D07.02-R67 | TR7.2-F12 · Simulate recovery with a separate trusted witness. Retain failed charges, count retries and check one clean replay. No operational quota or custody assurance. Stop for independent review. |
+
+UCI 352 acquisition, inspection, allocation and admission remain on HOLD. C1, DS-08, M5 and Track B stay on HOLD. Preserve the 252-date design, protected final 56 dates, supplier evaluation exclusion and all earlier exceptions.
+
+## OWN-34
+
+22 December 2026 · Recorded retrospectively under [OWN-35](https://drive.google.com/file/d/1WXgasxzJ96RDQIIHXIsV9epHYPEaLlTc/view) following the read-only [OWN-34 assessment](https://drive.google.com/file/d/1y04P2hENY5HidyE6nNGcxjIHs1t-X60S/view). The Project Owner accepted the [decision receipt](https://drive.google.com/file/d/1ahd9qigLJSgLbFE7zfh040dUcKC4AWEp/view) and [independent review](https://drive.google.com/file/d/1MRanovVobFOfwBgnqTYBBoEkfE7QazAT/view).
+
+| Decision | Accepted scope |
+|---|---|
+| D07.02-R68 | Accept OWN-33 and its independent review. Close TR7.2-F10 to F12 for the demonstrated synthetic cases only. |
+| D07.02-R69 | Retain the invoiced-unit research proposal. Sole custody, privacy, retention and the receiving location remain unqualified. |
+| D07.02-R70 | The single UCI 352 HEAD authority was exhausted on 22 December at 13:44 UTC. HTTP 200 with no body read. The permitted capture cannot establish length, wrapper or provenance. No repetition. |
+| D07.02-R71 | Retain HOLD. Require separate decisions for sealed receipt, inspection, analysis and admission. |
+
+## OWN-35
+
+22 December 2026 · [Offline assessment](https://drive.google.com/file/d/1WXgasxzJ96RDQIIHXIsV9epHYPEaLlTc/view) · The Project Owner authorised the following work. Local execution awaits independent review. See the [evidence](EVIDENCE_LOG.md#own-35).
+
+| Decision | Execution and limits |
+|---|---|
+| D07.02-R72 | Record acceptance of OWN-34 and its review once. Preserve the protected 252 dates, supplier evaluation exclusion and all historical exceptions. |
+| D07.02-R73 | The documented checkpoints show zero dataset body bytes. The records do not establish an upper bound on past charges plus unused commitments. OWN-15 gives UCI no allowance. The 32 MiB example requires a bound of at most 316,445,568 prior bytes and express scope extension. |
+| D07.02-R74 | Reconcile named Phase 07 storage by physical identity. The observed subset fits the envelope. Total retained usage and peak growth still need enforceable bounds. Quarantine A has no verified writer. |
+| D07.02-R75 | Submit one decision sheet. Resolve historical byte scope first. A separate owner decision must precede any transfer. No new request, implementation, allocation or admission. |
+
+UCI 352, C1, DS-08, M5 and Track B remain on HOLD. Task 07.02 and Phase 07 remain In Development. Task 07.03 and Phase 08 are unauthorised.
+
+## OWN-36
+
+22 December 2026 · [Owner decision](https://drive.google.com/file/d/1C1DFqqSpSx99wdo6MdF86sXTs8hXlQHJ/view) · [Local evidence](EVIDENCE_LOG.md#own-36) awaits independent review.
+
+| Decision | Scope and disposition |
+|---|---|
+| D07.02-R76 | Accept OWN-35 and its independent review for the offline assessment. Count the selected receipt once and retain its identical duplicate. |
+| D07.02-R77 | Replace the shared planning assumption for UCI Online Retail 352 with a separate prospective 32 MiB (33,554,432-byte) ceiling. Keep DS-08 frozen at 350,000,000 bytes with exposure unknown. No combined cap, reset, credit, grant, allocation or attempt. Keep analytical rows and the exhausted dependency allowance separate. |
+| D07.02-R78 | One isolated local portability run matched both synthetic references. Shared-state contention passed. Joint restoration and incoming body bytes remain uncontrolled. Retain all-body accounting, including errors and buffering. No integration. |
+| D07.02-R79 | Physical free space passes the current screen. Retention, growth, sole-writer access, whole-file privacy, duration and provenance remain open. Keep Quarantine A absent. No release. |
+
+UCI 352, DS-08, C1, M5 and Track B remain on HOLD. No new source contact, counter access, acquisition, inspection or phase progression.
+
+## OWN-37
+
+22 December 2026 · [Owner instruction](https://drive.google.com/file/d/1r4Dbu3sKvUq_nK5ucIITmB3DsFFGBgqr/view) · [Local documentary assessment](EVIDENCE_LOG.md#own-37) awaiting independent review.
+
+| Decision | Disposition |
+|---|---|
+| D07.02-R80 | Accept OWN-36 and its review for synthetic engineering only. Retain the separate prospective 32 MiB ceiling for UCI 352, zero operational allocation and separate row limits. DS-08 exposure remains frozen and unknown. |
+| D07.02-R81 | Keep counting every incoming response body, including refused, partial, error and buffered bytes. No documented preventive bound covers all arrivals before stopping. Zero dispatch is the only demonstrated compliant action. |
+| D07.02-R82 | Shared local state handles ordinary contention. No independent authority demonstrably consumes a grant across roots before dispatch and survives coordinated restoration. |
+| D07.02-R83 | Recommend A, maintain HOLD and close this assessment pending material evidence. B requires both upstream enforcement and independent single use. C would count all body bytes returned to the application and requires an explicit amendment accepting possible excess arrivals. Neither alternative is released. |
+
+Preserve all other gates. No change to the measurement boundary, no waiver of single use and no phase progression.
+
+## OWN-38
+
+22 December 2026 · [Closure](https://drive.google.com/file/d/1XAsCTnAEz6yrizjBP-OQ3lgqQ2RAHyv6/view) recorded once under OWN-40.
+
+| Decision | Binding outcome |
+|---|---|
+| D07.02-R84 | Accept OWN-37 and the independent review in documentary scope. Both operational controls remain unproven. |
+| D07.02-R85 | Keep option A. The UCI 352 prospective ceiling covers 33,554,432 incoming body bytes including errors and buffering. Require independent single-use authority. Zero allocation and zero attempts. |
+| D07.02-R86 | Close this investigation. Reconsider only an affected question on material new evidence or separate authority. No repeat work. |
+
+## OWN-40
+
+22 December 2026 · [Owner authority](https://drive.google.com/file/d/1s8QsSa2dLCxJ8ERocNV0YYbSgVRTrNe8/view) · [Local evidence](EVIDENCE_LOG.md#own-40) awaits independent review.
+
+| Decision | Binding outcome |
+|---|---|
+| D07.02-R87 | Accept [OWN-39](https://drive.google.com/file/d/1gWh7L5qD_VUHQvdZpFfTDbG9_NbwYquI/view) and adopt [supplement v1.2](NA02_Phase07_Plan_v1.2.md) to v1.1. The historic Draft filename remains unchanged. |
+| D07.02-R88 | Integrate only the first DS-07 source-readiness fixture, reusable modules, focused tests and Notebook 01. Preserve contracts v0.2, the completed demonstration and Seasonal Naïve. |
+| D07.02-R89 | Consolidate governance and provide one local receipt. After review, the owner may decide whether to amend Task 07.03 for synthetic engineering only, deferring real admission. No transition or closure. |

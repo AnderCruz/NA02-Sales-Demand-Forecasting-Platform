@@ -130,3 +130,50 @@ Earlier source assessments above remain historical. [OWN-11](../approvals/NA02_P
 | Track B | On hold. Retailer, rights, matched comparator and adequate operational evidence remain prerequisites. |
 
 OWN-12 maintains the above scope. The v0.2 evaluation and snapshot receipts use separately constructed DS-07 fixtures solely for engineering. DS-08 stays conditional, provider evaluation and final holdout access stay excluded, and Track B remains on hold.
+
+## Task 07.01 source qualification overlay
+
+[OWN-14](../approvals/NA02_Phase06_Closure_and_Phase07_Approval_v1.0.md) permits metadata research only. DS-08 remains Conditional. V1.0 revision 01c3bb306415e09d3ccd2fe762f33eb3aeb2affd identifies original data/train.parquet, 315,398,578 bytes, LFS SHA-256 e744c537ed16a8254c50f8456de7c5614866d4d8b6787e3cc3b67be02ea2f1e3. The pinned card declares CC BY 4.0. HOLD for acquisition pending authority and rights, custody and reader decisions. The provider evaluation object is excluded from access and acquisition. DS-07 remains synthetic-only. DS-09 is conditional under separate authority. Track B stays on hold. [DS-08 qualification](NA02_DS08_Source_Qualification_v1.0.md)
+
+Under [OWN-15](../approvals/NA02_Task07_02_Conditional_Acquisition_Approval_v1.0.md), Task 07.01 is accepted. The exact DS-08 train object has conditional authority with gates A–E. Its status remains Conditional and the transfer is on HOLD. Provider evaluation remains excluded. The technical execution and remaining decisions are documented in the [DS-08 transfer gates](NA02_DS08_Transfer_Gates_v1.0.md).
+
+21 December 2026 · [OWN-18](../approvals/NA02_Task07_02_OWN18_Acceptance_v1.0.md) accepts Iteration 02 in the synthetic scope and the addendum as a record. The [consolidated update](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) records D07.02-R09 to R12. DS-08 remains on HOLD. Stop at independent review within 07.02. Any real access requires fresh review and explicit owner release.
+
+21 December 2026 · [OWN-19](../approvals/NA02_Task07_02_OWN19_DS07_Planning_Decision_v1.0.md) accepts the OWN-18 report. The [Phase 07 plan v1.1](NA02_Phase07_Plan_v1.1.md) amendment limits current work to DS-07 planning within Task 07.02. No implementation or closure. DS-08 remains on HOLD and empirical validation is deferred.
+
+21 December 2026 · [OWN-20](../approvals/NA02_Task07_02_OWN20_DS07_Integration_v1.0.md) accepts the plan and supersedes the documentation-only restriction for one DS-07 demonstration. [Results](EVIDENCE_LOG.md) await independent review. Stop within Task 07.02. No milestone acceptance, admission or real release.
+
+21 December 2026 · [OWN-21](../approvals/NA02_Task07_02_OWN21_DS07_Closure_v1.0.md) closes the integrated DS-07 milestone for synthetic engineering only. DS-08 remains Conditional and on HOLD. No source admission or empirical validation. Track B stays on hold.
+
+21 December 2026 · [OWN-23](../approvals/NA02_Task07_02_OWN23_Single_Operator_Assessment_v1.0.md) screens C1 and C2 only for a proposed single-operator study. No source identifier or approval is assigned. The instruction cites [Online Retail, UCI 352](https://www.archive.ics.uci.edu/dataset/352/online%2Bretail), distinct from the registered DS-03, [Online Retail II, UCI 502](https://archive.ics.uci.edu/dataset/502/online_retail%2Bii). Neither establishes store-level support. DS-08 remains conditional and on HOLD.
+
+21 December 2026 · [OWN-24](../approvals/NA02_Task07_02_OWN24_Method_B_C1_Qualification_v1.0.md) retains DS-03 as UCI Online Retail II (502). No new source identifier is assigned.
+
+**C1 · Documentary qualification · HOLD.** [Jimmy Smith, Retail Transactions and Stocks Data, V1](https://data.mendeley.com/datasets/27x8mjm8k4/1) · DOI `10.17632/27x8mjm8k4.1`. The expected ZIP digest and catalogue identifiers are recorded under D07.02-R32. No observed file identity or empirical coverage. Resolve delivery and rights, sample selection, expected keys, timing, exposure and resource scope before a bounded proposal. No admission or automatic switch to C2.
+
+21 December 2026 · [OWN-26](../approvals/NA02_Task07_02_OWN26_C1_Contact_and_Manual_Access_v1.0.md) · C1 V1 remains on HOLD. The [Mendeley Data FAQ](https://data.mendeley.com/faq) directs dataset enquiries to [Mendeley Support](https://www.elsevier.support/mendeley/contact) under Data. Direct contact, forwarding and bounded delivery remain unverified. No C1 allocation.
+
+## OWN-28
+
+21 December 2026 · [Decision record](DECISION_REGISTER.md#own-28) · [Documentary assessment](https://drive.google.com/file/d/1vnr_ii9wEbzOVcRxiw9sYJFOThKSp4qF/view)
+
+| Local reference | Reconciled scope |
+|---|---|
+| DS-08 | NA03 DS03 maps to the [OWN-15 training object](NA02_DS08_Transfer_Gates_v1.0.md). The recorded revision, path, length and digest match. The reported 84.45% within-span share cannot determine the NA02 95% independently expected-key test. No native gross-unit conversion or access right follows. Later fictional scenarios provide no real population. |
+| DS-02 | M5 Accuracy is the preferred fallback on HOLD. The [earlier 1,969 dates](NA02_Data_Source_and_Rights_Assessment_v0.1.md) describe the wider calendar. Only original training through day 1,913 could be proposed. Days 1,718–1,913 are illustrative only. Require official rights and isolated training packaging before reconsideration. |
+| DS-10 | Favorita Grocery Sales is screened out as published. DS-11 is a distinct family-level release. |
+| DS-03 | UCI 502 remains an online item-day alternative requiring a separate scope decision. It is unrelated to the NA03 identifier. |
+
+C1 remains outside the three alternatives. See [OWN-27](DECISION_REGISTER.md#own-27) for the exhausted contact authority.
+
+## OWN-31
+
+21 December 2026 · [OWN-31](DECISION_REGISTER.md#own-31) · **Online Retail (UCI 352) · planning only · acquisition and inspection on HOLD.** The separate [pilot plan](NA02_PHASE_07_WORK_START.md#own-31) leaves DS-03 (Online Retail II, UCI 502) unchanged. No new source identifier. Exclude mirrors and conversions.
+
+**Documentary evidence from [OWN-31](https://drive.google.com/file/d/1bWladP_UPVAdVxwddmu-VwQU6Yw8m5xE/view).** Chen, D. (2015). [Online Retail](https://archive.ics.uci.edu/dataset/352/online%2Bretail). UCI Machine Learning Repository. [DOI 10.24432/C5BW33](https://doi.org/10.24432/C5BW33). The catalogue describes a UK online gift retailer with wholesale customers, 541,909 records from 1 December 2010 to 9 December 2011 and `Online Retail.xlsx` displayed as 22.6 MB. These figures establish neither exact transfer size nor invoice, product or calendar coverage. Retain attribution, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), notices and a record of changes without implying endorsement. Privacy, processing, retention and publication require separate review.
+
+**Proposed measure.** Key daily positive merchandise units invoiced by source version, channel, product code and date. Preserve unit, lineage, maturity, status and exclusions. The v0.2 completed-sales field and shop key cannot stand in for this measure. Document any extension before mapping. No fulfilment, stockout, latent demand or UK market claim.
+
+- Keep invoice and stock codes as text. Confine invoice identifiers to a restricted reader. Distinguish invoice lines from duplicates. Check cancellation prefixes case-insensitively. Separate corrections, negative quantities and unusual prices. Preserve sterling precision. Sign alone cannot identify returns.
+- Limit descriptions to necessary controlled classification. Exclude customer identifiers and country from analytical products, logs and notebooks. Geography cannot supply a shop key.
+- Resolve timestamps, zone, revisions, receipt lag, product lifetimes, missingness, calendar and units before scoring. Validate merchandise rules from discovery only. Record zero only with verified exposure, coverage and absence of eligible invoices. Otherwise preserve unknowns.

@@ -274,3 +274,220 @@ Temporary checker in Work-only scratch. No product code, fixtures, host installa
 | ID | Evidence | Disposition |
 |---|---|---|
 | P06-ACCEPT | [OWN-13](../approvals/NA02_Task06_01_Acceptance_Record_v1.0.md) and [independent review and provenance](../approvals/NA02_Task06_01_Independent_Review_Provenance_v1.0.md). | Independent corrective review passed, and the Project Owner accepted AC06-01–08, v0.2 and TR6-F01–F05 for synthetic engineering. The exact reviewed candidate and approved delta are verified separately in the local commit receipt. |
+
+## Phase 07 documentary evidence
+
+| ID | Evidence | Disposition |
+|---|---|---|
+| P07-OWN | [OWN-14](../approvals/NA02_Phase06_Closure_and_Phase07_Approval_v1.0.md) and matching 111-path local preflight and prior review evidence. | Phase 06 Completed in synthetic scope. 07.01 authorised. |
+| P07-DS08 | [DS-08 qualification](NA02_DS08_Source_Qualification_v1.0.md), pinned listing/card receipts and [field mapping](NA02_DS08_Contract_Mapping_v1.0.md). | Metadata only. Exact train object and integrity expectation established. Actual fitness and outstanding rights questions remain open. |
+| P07-PLAN | [Cohort and holdout protocol](NA02_DS08_Cohort_and_Holdout_Protocol_v1.0.md) and [acquisition and reader plan](NA02_DS08_Acquisition_and_Dependency_Plan_v1.0.md). | HOLD for acquisition; proposed tests and owner decisions. |
+| P07-CHECK | Local verification and compact Task 07.01 package. | Offline QA, preservation and documentary evidence. Independent review pending. |
+
+## Task 07.02 evidence
+
+| ID | Evidence |
+|---|---|
+| P07-02-OWN | [OWN-15](../approvals/NA02_Task07_02_Conditional_Acquisition_Approval_v1.0.md), prior review and verified predecessor path identities. |
+| P07-02-GATES | [DS-08 transfer gates](NA02_DS08_Transfer_Gates_v1.0.md), publisher and wheel identification, synthetic access probes and separate reader. |
+| P07-02-VERIFY | Task 07.02 technical review package contains full commands, outcomes, provenance, resource readings, patch and scope-preservation evidence. Real dataset bytes received remain zero. |
+
+## Task 07.02 · Corrective Iteration 01 · 21 December 2026
+
+| ID | Evidence |
+|---|---|
+| P07-C1-OWN | [OWN-16](../approvals/NA02_Task07_02_OWN16_Corrective_Approval_v1.0.md) and preserved original review. |
+| P07-C1-LOCAL | R01–R02 in the [corrective handover](NA02_Task07_02_Corrective_Iteration_01_v1.0.md). Separate recovery and successful offline checks. Custody failed. |
+| P07-C1-DOC | Pinned documentation and listing matched, 5,488 response bytes. No real object requests. |
+| P07-C1-QA | 163 passed, 38 focused subset, reader and scale checks, Ruff, pip, offline lock and sync, v0.2 output comparisons. See the corrective review ZIP for commands, measurements and projection. |
+
+## Task 07.02 · Corrective Iteration 02 · 21 December 2026
+
+| Evidence | Scope |
+|---|---|
+| P07-C2-OWN | [OWN-17](../approvals/NA02_Task07_02_OWN17_Corrective_Approval_v1.0.md) and predecessor identities. |
+| P07-C2-LOCAL | Separate README delta, unchanged index, lock, local variants and environments. The 139 and 18 external entries remain unavailable. |
+| P07-C2-QA | [Iteration 02 handover](NA02_Task07_02_Corrective_Iteration_02_v1.0.md) and review ZIP with counter and provenance reproductions, 196 local tests, offline checks, isolated scale, replay and command evidence. |
+| P07-C2-SIM | [Retrospective proposal](NA02_DS08_Retrospective_Rehearsal_v1.0.md), frozen synthetic receipt and separate replay. No final labels. |
+
+## Task 07.02 · OWN-18 · 21 December 2026
+
+| Evidence | Provenance and finding |
+|---|---|
+| P07-18-OWN | [OWN-18](../approvals/NA02_Task07_02_OWN18_Acceptance_v1.0.md) and five verified exchange references. The independent addendum review matched 15 directly and reconciled A1, A2 and P3 by reference. The 196 earlier passes were not repeated. |
+| P07-18-CUSTODY | Addendum B1 and B2 dated 9 and 21 December. The same development principal could restore access. No new probes. |
+| P07-18-ARCHIVE | At 13:47 UTC−03:00 one read-only search checked exact snapshot directory names within the approved central NA02 archive, local historical archive and recovery copy. Central root unavailable, no matching set in the other two. No links followed. Original index SHA-256 values expected from P1 and P2 were `36b84957663be6c7d5b19a2f7c713a3a52eda8609fa6f2b63363884008142e63` and `2a0bc73e5b06bf4030dbebb53caf1ca57c2fa064ab90075a26e5f2b8949e5150`. Neither available for comparison. Preserve P3, P4 and P5. |
+| P07-18-DOC | Addendum A1–A3 and C1. Reviewed public CC BY 4.0, Hub terms and Xet bridge documentation on 21 December. The [consolidated update](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) links the sources. No provider contact or data endpoint. |
+
+## Task 07.02 · OWN-19 · 21 December 2026
+
+| Evidence | Scope |
+|---|---|
+| P07-19-OWN | [OWN-19](../approvals/NA02_Task07_02_OWN19_DS07_Planning_Decision_v1.0.md) and four verified exchange references including the [accepted OWN-18 report](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md). The 196 local passes on 21 December are historical. |
+| P07-19-PLAN | [Phase 07 plan v1.1](NA02_Phase07_Plan_v1.1.md) maps the existing DS-07 definitions and P06-CORR, P06-ACCEPT and P07-C2-QA evidence. Proposed counts are expectations from document and source inspection. The DS-08 reader and P07-C2-SIM rehearsal remain separate. |
+| P07-19-HOLD | P07-18-CUSTODY, P07-18-DOC and P07-18-ARCHIVE carried forward. The successful 9 December result is historical. The 139 and 18 external members and earlier host differences remain unresolved. No search or test repeated. |
+
+## Task 07.02 · OWN-20 · 21 December 2026
+
+| Evidence | Scope and result |
+|---|---|
+| P07-20-OWN | [OWN-20](../approvals/NA02_Task07_02_OWN20_DS07_Integration_v1.0.md) accepted OWN-19 and [plan v1.1](NA02_Phase07_Plan_v1.1.md). Track A, OWN-11, DS-07 literal-v1, v0.2 engineering only. |
+| P07-20-RUN | Valid, rejected duplicate and fresh-process replay in sequence. All three worker exits and the controller exit were 0. Two accepted runs each had 9 partitions, 46 records, 7 eligible manifests, one series and 28 leads. Separately frozen actual states covered all 28 cells. One included at lead 7, 27 missing and excluded primarily for absent comparator. No scoring. |
+| P07-20-REFUSAL | DUPLICATE_PARTITION for the repeated initial sale. Zero accepted outputs in the rejected attempt. Prior receipt and metadata unchanged. Refusal record SHA-256 `639c8349aafa5c5a8cae3ed27573237c2885f53dfb91c55708af1dffb8e3f30b`. |
+| P07-20-REPLAY | Thirteen canonical digests and all counts agreed. Stable evidence receipt SHA-256 `6921291467c5d443a4ee9c88c086d5a576e25efec5546e607096545ffc8c041c`, 2,660 bytes each. Separate process and resource records are retained locally. |
+| P07-20-REVIEW | `NA02_Phase07_Task02_OWN20_DS07_Integration_Review_v1.0.md` contains the exact local evidence runner, portable commands, measured limits, source identities and results. Historical 196 passes retained without rerunning the suite. Independent review and separate owner decision pending. |
+
+## Task 07.02 · OWN-21 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-21-ACCEPT | [OWN-21](../approvals/NA02_Task07_02_OWN21_DS07_Closure_v1.0.md) records the Project Owner’s acceptance of OWN-20 and the independent review. P07-20-RUN covered 28 daily leads for one synthetic series. Only D+7 had both an eligible actual and a timely comparator. P07-20-REFUSAL rejected the duplicate before output. P07-20-REPLAY matched all 13 digests in a fresh process. |
+| P07-21-LIMIT | The reviewer reproduced the scenario with the same validators. Only the integrated DS-07 milestone is closed. No empirical, accuracy or commercial claim follows. The 196 prior passes remain historical. |
+| P07-21-HANDOVER | Governance only. The [approval record](../approvals/NA02_Task07_02_OWN21_DS07_Closure_v1.0.md) identifies the exchange sources by SHA-256. No tests, demonstrations or replays were repeated. The single exchange receipt is `NA02_Phase07_Task02_OWN21_Governance_Receipt_v1.0.md`. |
+
+## Task 07.02 · OWN-22 · 21 December 2026
+
+| Reference | Evidence and boundary |
+|---|---|
+| P07-22-REVIEW | [OWN-22](../approvals/NA02_Task07_02_OWN22_DS08_Reassessment_v1.0.md) and all five referenced exchange records matched their recorded digests. The independent reviewer verified the OWN-21 receipt. Live Git preservation was reported by Codex. |
+| P07-22-AC | The [transfer gates](NA02_DS08_Transfer_Gates_v1.0.md) and [OWN-18 questions](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) agree with the pinned metadata and unresolved issues. OWN-22 supplies public channels and unsent drafts. No provider contact or acquisition. |
+| P07-22-B | OWN-22 clarifies the [rehearsal](NA02_DS08_Retrospective_Rehearsal_v1.0.md). Prevent final-period exposure before operator access and exclude exposed periods from any evidential claim. No protocol change. |
+| P07-22-HANDOVER | `NA02_Phase07_Task02_OWN22_Consolidated_Review_v1.0.md` records the documentary reconciliation. No tests, demonstrations, replays, route probes or archive checks. |
+
+## Task 07.02 · OWN-23 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-23-BC | [OWN-23](../approvals/NA02_Task07_02_OWN23_Single_Operator_Assessment_v1.0.md) reconciles the supplied research with the source register, evaluation definitions and prior controls. The instruction and review matched Drive SHA-256. All five cited digests matched exchange metadata. |
+| P07-23-B | The [pilot rules](NA02_Commercial_Pilot_Requirements_v0.1.md) govern missing weekdays. The 196-date proposal omits final assessment. No changes to the 252-date protocol. |
+| P07-23-C | Only UCI catalogue identities needed extra metadata verification. See [source register](DATA_SOURCE_REGISTER.md). C1 sampling and reconciliation remain unverified. No dataset access. |
+| P07-23-REVIEW | `NA02_Phase07_Task02_OWN23_BC_Assessment_v1.0.md` is the sole review record. No repeated investigation, execution or adoption. |
+
+## Task 07.02 · OWN-24 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-24-OWN | [OWN-24](../approvals/NA02_Task07_02_OWN24_Method_B_C1_Qualification_v1.0.md) and all four cited exchange digests matched. The owner accepted the independent review of OWN-23. |
+| P07-24-B | D07.02-R31 records the separate Method B design. Discovery dates do not guarantee completed observations. No first-target shift or protected-period reuse. |
+| P07-24-C1 | D07.02-R32 separates documented facts, pre-transfer blockers and checks requiring later authority. [Iteration 02](NA02_Task07_02_Corrective_Iteration_02_v1.0.md) documents 37,228 synthetic reader reservations. Their applicability to C1 remains unresolved. |
+| P07-24-HOLD | `NA02_Phase07_Task02_OWN24_C1_Documentary_Qualification_v1.0.md` · HOLD. No real data, probes, tests, execution or expenditure. |
+
+## Task 07.02 · OWN-25 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-25-OWN | [OWN-25](../approvals/NA02_Task07_02_OWN25_C1_Manual_Plan_v1.0.md) and the seven cited exchange checksums matched. OWN-24 and the independent review were accepted. |
+| P07-25-ROWS | 2026-12-21T16:35:56-03:00 · Read-only inspection of the DS-08 synthetic pair. Opening 18,614 plus 36 positive entries totalling 18,614. Matching receipts and stable journals. Historical and live balances agree at 37,228 reserved and 462,772 remaining. No debit. |
+| P07-25-PLAN | The V1 ZIP plan lacks demonstrated permissions, redirect and cumulative byte controls, pre-receipt protections and scientific support. No live check of delivery. |
+| P07-25-REVIEW | `NA02_Phase07_Task02_OWN25_Consolidated_Review_v1.0.md` · Single official handover. Draft reviewed internally. No message sent or data received. |
+
+## Task 07.02 · OWN-26 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-26-OWN | [OWN-26](../approvals/NA02_Task07_02_OWN26_C1_Contact_and_Manual_Access_v1.0.md) and five cited exchange digests matched. No material change apparent in the retained usage evidence. |
+| P07-26-PLAN | P07-25-ROWS remains a dated DS-08 observation. No new reconciliation, allocation, counter change or cross-source enforcement. |
+| P07-26-ACCESS | The dated sources under D07.02-R40 distinguish repository support, contributor identity, version integrity, platform conditions and unresolved delivery controls. |
+| P07-26-REVIEW | `NA02_Phase07_Task02_OWN26_Consolidated_Review_v1.0.md` · No contact, form interaction, data access or transfer probe. |
+
+## Task 07.02 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-27-NOTICE | [OWN-27](https://drive.google.com/file/d/1e0mWjh_ThD5qRaHQ02DOHutTS2G85Cc4/view) · SHA-256 `ba6edb8bd074dfa5c9c1e63aa7d462d628e05ba5f719e7ce5917462dee0b3b98`. The two cited exchange digests matched. Acknowledgement only. |
+| P07-28-PLAN | [OWN-28](https://drive.google.com/file/d/1vnr_ii9wEbzOVcRxiw9sYJFOThKSp4qF/view) · SHA-256 `b7758ae776f0f1b0447aecbe0cbdf1a5196d4ed94ae0b409eb896bb6611d2743`. All four identifiers matched the NA02 specification. No NA03 workspace or data access, new research or counter inspection. |
+| P07-28-RECEIPT | `NA02_Phase07_Task02_OWN28_Governance_Receipt_v1.0.md` · One receipt for governance changes only. |
+
+## Task 07.02 · OWN-29 · 21 December 2026
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-29-INPUT | [OWN-29 implementation package](https://drive.google.com/file/d/1cCjiH4wzhbuuJDS1RbXuWhBX_yazJA3P/view) · 13,462 bytes · SHA-256 `6cd5f43238ce3bb9862b85e97ececfd20865e68d0bbecd5793f00c72de4815a7`. Eight payload checksums and all five v0.2 references matched. |
+| P07-29-CHECK | `src/na02/seasonal_naive.py`, `tests/contract/seasonal_cases.py` and `tests/contract/test_seasonal_naive.py` added. Ruff exited 1 on two I001 findings and B008. After local import layout and default constant fixes, Ruff, unittest and pytest exited 0. The same 16 cases passed under both runners. |
+| P07-29-REPLAY | Seeds 17 and 89 · exit 0 each · 127,504 bytes each · identical SHA-256 `4f6850b1edf7101e50bed54a0cc90353d03864ae5ff457ae89fc7a051bbd46eb`. All 28 lead summaries matched. 118 matches among 128 eligible and 140 expected occurrences. Synthetic arithmetic and timing only. |
+| P07-29-REVIEW | `NA02_Phase07_Task02_OWN29_Seasonal_Naive_Integration_Review_v1.0.md` · Single Drive handover with commands, digests, differences and limits. Await independent review. |
+
+## OWN-31
+
+21 December 2026 · Task 07.02 · Documentary reconciliation under NEDS v1.1, ADP v1.0 and NDS v1.0.
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-30-ACCEPT | [OWN-30](https://drive.google.com/file/d/1TyXgBlukS6cVAqRyg8_BS1ZOWEFxWfiX/view) · SHA-256 `4fb9eaa32282943deffb8133a811491d0f3199c67793604c9a5dfffda0c03052`. The three final file identities match the [independent review](https://drive.google.com/file/d/1R6m1jI_q2ruJGqgID1KwxVmfl4UcGtkC/view) · SHA-256 `6d99ad1154dbebdec3d9a5a47b358025e1ef18d35986615f54577436cf151262`. P07-29-REVIEW accepted within synthetic scope only. |
+| P07-31-PLAN | [OWN-31](https://drive.google.com/file/d/1bWladP_UPVAdVxwddmu-VwQU6Yw8m5xE/view) · SHA-256 `c198fc92d7e19ee8cd4478cd0aaf9d02733fbbf4c0886cc291c1f54f77eef1e3`. Publisher statements and proposals reused as supplied. See the [pilot plan](NA02_PHASE_07_WORK_START.md#own-31) and [UCI 352](DATA_SOURCE_REGISTER.md#own-31). No payload, reader, counter or live capacity assessment. |
+| P07-31-RECEIPT | `NA02_Phase07_Task02_OWN31_Documentary_Reconciliation_Receipt_v1.0.md` · One consolidated receipt for documentary review. No new tests or technical work. |
+
+## OWN-32
+
+22 December 2026 · Phase 07 · Task 07.02 · [OWN-32](DECISION_REGISTER.md#own-32) · NEDS v1.1, ADP v1.0 and NDS v1.0.
+
+| Reference | Local evidence and limits |
+|---|---|
+| P07-32-OWN | [OWN-32](https://drive.google.com/file/d/1cVO5o8KypPKkreCytL2BndwmXjXsWw40/view) · SHA-256 `ed306b664d97cc19e131c9eebe313260e1da95d243d4fb1a34e7fbb244762592`. The [independent review](https://drive.google.com/file/d/1j9lgAJDztfEbfJ1Uf_XLEYaUXn_pSYcQ/view) · SHA-256 `6644e62b4dc9ae3c48c8f4236c9caa310bf238dc5afadd8a77e7ee4070512924` · cites the unchanged P07-31-PLAN and P07-31-RECEIPT. |
+| P07-32-PACK | [synthetic review pack](https://drive.google.com/file/d/1Sgsp2TJdWgihIj9mdswRghBvmROwwmWI/view) · 17,661 bytes · SHA-256 `8cfbc6376fa04b0548f61bb8ee349c9484dfb416439c8439ee09af8c99fd74ec`. CRC, 12 members and 11 manifest hashes verified. Five modules under `tests/own32/`. Ruff passed after style edits in four copies. |
+| P07-32-FOCUS | CPython 3.12.16 · 27/27 focused cases, exit 0. Accounting 11, invented reader and isolation 12, scoring 4. No historical suite or live state. |
+| P07-32-REPLAY | Controller and both workers exited 0. Each result matches the reference, 4,639 bytes · SHA-256 `33d579c6ff6e3e1e1a194fad59b00196d04e6c096fa23c54cecfc5a868f8c847`. Each run visited 196,006 source rows and 70,000 pairs. The two runs charge 197,058 analytical rows across eight entries. |
+| P07-32-LIMIT | The fixture assumes maturity on the issue day. Leads 7, 14, 21 and 28 use that day for 10,000 of 70,000 pairs per run. OWN-29 excludes the unfinished day. No claim of equivalent cut-offs or empirical performance. |
+| P07-32-REVIEW | `NA02_Phase07_Task02_OWN32_Local_Synthetic_Integration_Review_v1.0.md` · One Drive report for independent review. |
+
+## OWN-33
+
+22 December 2026 · Phase 07 · Task 07.02 · [OWN-33](DECISION_REGISTER.md#own-33) under NEDS v1.1, ADP v1.0 and NDS v1.0.
+
+| Reference | Local evidence and boundary |
+|---|---|
+| P07-33-OWN | [Decision](https://drive.google.com/file/d/1aMObV20vNfdC1Q4uDA2sJAdnscySMFgy/view) · SHA-256 `a0f8864eaf04c4e3a489736487390d284e5aa09f6b3edd03741dd565d69193e9`. [Independent review](https://drive.google.com/file/d/1lw-x0JAp2tT2kqIvM6-RqSMsiWVWkNCM/view) · SHA-256 `8d3f029814dd7142f2dec8698a92d106d99d9cbc187a45b9c73f115563e8aef6`. P07-32-REVIEW accepted within synthetic scope. |
+| P07-33-PACK | [Corrections and RECEIPT.md](https://drive.google.com/file/d/1WOTQp3mujL_O0_zgOsy218XZgjkidXL0/view) · 35,618 bytes · SHA-256 `9e4a1d50e186452cced8e471bb0031a5dae437725071eb7d5049ff6f12dd38d5`. CRC, 15 members, 14 manifest entries and all five local OWN-32 identities verified. Original diff reconciled in memory. |
+| P07-33-CHECK | Five additions under `tests/own33/`. Ruff passed after ten style corrections across four files. The same 49 focused cases passed as in the pack, comprising 17 accounting, 20 reader and 12 forecast or selection cases. The local OWN-29 lookup agreed in 700 synthetic comparisons. No historical suite. |
+| P07-33-REPLAY | Two workers, 70,000 incremental comparisons each, 28 lead summaries and 201,058 simulated charges in total. Independent verifier passed. Both 4,689-byte results match SHA-256 `14ca4b61a42f8478b08896f3d5f7692773981d7992dfa6152b18003828b40a8f`. Strict audit `b8e681ae506c613a5de26511ca272ea79a26035dc01c5ea052174fd69e0774d6`. |
+| P07-33-REVIEW | `NA02_Phase07_Task02_OWN33_Local_Synthetic_Corrections_Review_v1.0.md` · One Drive report for independent review with commands, local changes, resource comparison and remaining gates. |
+
+## OWN-35
+
+22 December 2026 · Task 07.02 · [OWN-34](DECISION_REGISTER.md#own-34) accepted and [OWN-35](DECISION_REGISTER.md#own-35) executed under NEDS v1.1, ADP v1.0, NDS v1.0 and communication protocol v1.0.
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-34-ACCEPT | [Receipt](https://drive.google.com/file/d/1ahd9qigLJSgLbFE7zfh040dUcKC4AWEp/view) · SHA-256 `215a55eb1e4f6b51c7f300c331c80572a2fc6057411ef58ed79844adc32d4305`. [Review](https://drive.google.com/file/d/1MRanovVobFOfwBgnqTYBBoEkfE7QazAT/view) · SHA-256 `3de55b73799e3ad4b327ee2d504eeb9ef4a0fda551a6b4575ab19514852f82eb`. Single HEAD consumed. All ten response fields unavailable in the capture. No replacement probe. |
+| P07-35-OWN | [Owner instruction](https://drive.google.com/file/d/1WXgasxzJ96RDQIIHXIsV9epHYPEaLlTc/view) · SHA-256 `2f08510097ad3184da822c59ee131d3883fb620c186389ccb2851958701d9eb4`. Restricted to offline assessment, governance and the decision sheet. |
+| P07-35-BYTES | P07-02-GATES, P07-C1-DOC, P07-C2-QA, subsequent authority and attempt records support zero observed dataset bytes at documented checkpoints. Coverage outside those executions and single-use enforcement remain unproven. The 24,944,619-byte wheel exhausted its separate allowance. No counter calls. |
+| P07-35-SPACE | At 14:09 UTC the named pre-edit inventory occupied 1,571,393,536 allocated bytes across 58,844 distinct identities including directories and links. The earlier 21-file subtotal overlaps this measurement. Physical free space exceeded the floor. Unmeasured retention, future overhead and private custody remain open. |
+| P07-35-REVIEW | `NA02_Phase07_Task02_OWN35_Offline_Decision_Receipt_v1.0.md` · One redacted decision sheet for independent review. No source contact, suite rerun or technical change. |
+
+## OWN-36
+
+22 December 2026 · Task 07.02 · [Decision](DECISION_REGISTER.md#own-36) · NEDS v1.1, ADP v1.0, NDS v1.0 and communication protocol v1.0. Digests below use SHA-256.
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-36-ACCEPT | The owner accepted the [selected OWN-35 receipt](https://drive.google.com/file/d/1XUBXP2xmxfQ2D-li6Xlrjf7jB97stbQ0/view) `116409dfa01d24893ba50005ff7236b25dd8c70a0585492eb5abb3d8a14bbe73` and [review](https://drive.google.com/file/d/1RKvahhPEK7pSM0nI-IOt66fOPe_XjhBJ/view) `47aa389601714eee41828a9cdca9a7e626db2a9d88a25c26f6f9a9995a67eac8`. Same-name duplicate retained and excluded from the evidence count. |
+| P07-36-POLICY | [OWN-36](https://drive.google.com/file/d/1C1DFqqSpSx99wdo6MdF86sXTs8hXlQHJ/view) `89e9c48c0c4891ff866a260779fcdce413075ea3a62e520f65d3fda78eb750f0`. Separate prospective planning only. Historical exposure remains unknown. No ledger access. |
+| P07-36-LOCAL | [Offline controls](https://drive.google.com/file/d/130FTIxg2O137Xy_GaqqaxHfjvQbvaEns/view) · 10,175 bytes · `f5a493040b13ae46afcce7193cfcfff05cdb88d5bbc157d89ec8cd75ca9fcc93`. Five regular members, CRC and four hashes passed. Linux CPython 3.12.16, one isolated `-I -B -S` run, exit 0. Both comparisons passed. Result 6,200 bytes · `8ab5ba4d4a868cbbb581edb69faa24ebeba268e1649e764f4430064e967f629c`. All 50 checks passed, including the counterexamples. No independent witness or transport guarantee. |
+| P07-36-SPACE | Reused P07-35-SPACE. Synthetic workspace occupied 368,640 allocated bytes. Host available 783,347,101,696 bytes at 15:02 UTC, WSL available 961,087,664,128 at 15:01 UTC. Missing retention and host growth remain unbounded. The current context cannot write to the proposed parent. |
+| P07-36-REVIEW | `NA02_Phase07_Task02_OWN36_Local_Decision_Receipt_v1.0.md` records the stage calculations, custody risks and open gates. Await independent review. |
+
+## OWN-37
+
+22 December 2026 · [R80–R83](DECISION_REGISTER.md#own-37) · Documentary comparison under NEDS v1.1, ADP v1.0, NDS v1.0 and communication protocol v1.0. All digests use SHA-256.
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-37-ACCEPT | [Instruction](https://drive.google.com/file/d/1r4Dbu3sKvUq_nK5ucIITmB3DsFFGBgqr/view) `906421c8dcde130073a6c34a41704e1f86f80b420b1533a6a1da9c16056220fb`. [Local receipt](https://drive.google.com/file/d/1d8MaNxc0XQBRSBDMUSVrHnPSIoSsoK_L/view) `b314e07d1f6ff148827f0069ebaad1042059798e2f085eab518bd67fb252078e` and [independent review](https://drive.google.com/file/d/1bQ35-bSZIYpBnVFPEDx3F_bqkc289pMB/view) `9af04ec251ab5615039d2e0757482af42469a50c5212f92d8063aafa6e7a9a99` accepted in synthetic scope. The frozen package identity agrees with P07-36-LOCAL. |
+| P07-37-BODY | The retained 6,200-byte WSL result matches P07-36-LOCAL. Simulated excess of one byte with zero accepted. The [DS-08 runbook](NA02_DS08_Acquisition_and_Dependency_Plan_v1.0.md#future-bounded-runbook) proposes streaming and admission checks. No proven bound on in-flight or buffered arrivals before the first read or after a stop decision. |
+| P07-37-GRANT | [F06](NA02_Task07_02_Corrective_Iteration_02_v1.0.md), [OWN-18](NA02_Phase07_Task02_OWN18_Consolidated_Evidence_Update_v1.0.md) and P07-33-REPLAY support local controls over synthetic rows. The writer controls both records. No independently durable single-use grant is evidenced. Drive remains for communication only. |
+| P07-37-REVIEW | `NA02_Phase07_Task02_OWN37_Local_Decision_Receipt_v1.0.md` · No material difference from the supervisor assessment. No reruns, live inspection, source contact or capacity refresh. Await independent review. |
+
+## OWN-40
+
+22 December 2026 · [Decisions](DECISION_REGISTER.md#own-40) · NEDS v1.1, ADP v1.0, NDS v1.0 and protocol v1.0. SHA-256 throughout.
+
+| Reference | Evidence and limits |
+|---|---|
+| P07-38-CLOSE | [OWN-38](https://drive.google.com/file/d/1XAsCTnAEz6yrizjBP-OQ3lgqQ2RAHyv6/view) `3731a4848eb4bc744bc233fcf8462b6dd6205f7e352da790de9ff4bd6d9ea75e` accepts the [OWN-37 receipt](https://drive.google.com/file/d/1bW7Js9PUUKEY_rVVuu_wswGqBQXx53Z5/view) and [independent review](https://drive.google.com/file/d/1MX4XQBcsOPdhqzZUVD6fehPllIL2kq_e/view). Option A retained. |
+| P07-40-PLAN | [Approved OWN-39](https://drive.google.com/file/d/1gWh7L5qD_VUHQvdZpFfTDbG9_NbwYquI/view) `4b40cfa881451584f9b4974e36b2d34730df43a142bd3e0741bfde4a4f59d5aa`. [OWN-40](https://drive.google.com/file/d/1s8QsSa2dLCxJ8ERocNV0YYbSgVRTrNe8/view) `1b5ee0703d6ef555ec1e9bad2720f9e1c65eabb1e5d24e6f9b03c377ab432ad7`. |
+| P07-40-PACK | [Scientific package](https://drive.google.com/file/d/1sJQRKdSGErH13PM5iZhtWy5sncHmxCiV/view) `d0dd1d9cfed1c3fa753c5f8d8b725659946de827a1fb3c6efd573af02b2cb4e7`. 42,975 bytes, 16 regular members, CRCs, 15 manifest hashes and four local pins matched. |
+| P07-40-QA | Verified CPython 3.12.16. Pytest 9.2.0 passed 19 focused cases. Ruff 0.17.6 initially flagged ISC004 and I001. Parenthesised SVG strings and expanded one import. Both syntax trees remained identical. Ruff passed. Independent module output matched all six reference hashes. |
+| P07-40-NB | Private copy, fresh IPykernel 7.4.0, 16 cells in order, seven code cells, two SVGs visually checked, orderly shutdown. Two earlier starts failed before any cell. Input and view identities matched the module. Source kept clean. |
+| P07-40-140 | 828 measured of 1,176. Day 133 had 21 packs over five of six keys, mean 4.2. Replay after late receipt and future perturbation checks preserved the first view. Digest `dbb4bd33c8b1c31a12f091c18eca88f1ff8a8be2afb42652b733f4e4dd2a4513`. |
+| P07-40-147 | 871 measured of 1,176. Day 133 had 30 packs over six keys, mean 5.0. Digest `baef23eb9bf00a4c5790636bd602c09f601a2d950bce027064bf9f58901a1566`. |
+| P07-40-REVIEW | `NA02_Phase07_Task02_OWN40_Local_Scientific_Receipt_v1.0.md` records commands, result identities, storage, resource measurements and remaining limitations for independent review. |
